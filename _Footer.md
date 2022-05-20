@@ -1,1 +1,1 @@
-dd
+Copyright © 2022-2022 Dump Serviços em Tecnologia LTAD. [Documentation terms of use](https://github.com/dumptecnologia/.github/wiki/terms-and-conditions)
