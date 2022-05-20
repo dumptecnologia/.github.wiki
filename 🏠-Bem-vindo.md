@@ -9,6 +9,6 @@ Fique a vontade para enviar suas contribuições 🧡
 
 | Colaboradores | Nome                     | Email                       | Cargo                      |
 |---------------|--------------------------|:----------------------------|----------------------------|
-|               | Douglas `Metal` Medeiros | douglasmedeiros@dump.tec.br | Arquiteto de Software      |
-|               | Maicol `Maicuts` Kaiser  | maicolkaiser@dump.tec.br    | Administrador de Redes     |
-|               | Samuel `Sublate` Santos  | samuelsantos@dump.tec.br    | Desenvolvedor  de Software |
+| ![Douglas Medeiros](https://avatars.githubusercontent.com/u/41749399?s=96&v=4) | Douglas `Metal` Medeiros | douglasmedeiros@dump.tec.br | Arquiteto de Software      |
+| ![Maicol Kaiser](https://avatars.githubusercontent.com/u/16046333?s=96&v=4) | Maicol `Maicuts` Kaiser  | maicolkaiser@dump.tec.br    | Administrador de Redes     |
+| ![Samuel Santos](https://avatars.githubusercontent.com/u/87145442?s=96&v=4) | Samuel `Sublate` Santos  | samuelsantos@dump.tec.br    | Desenvolvedor  de Software |
