@@ -53,5 +53,5 @@ Os livros dessa categoria são importantes mas indifere de uma linguagem de prog
 
 [TDD na pratica](https://www.amazon.com.br/Tdd-Test-Driven-Development-Pratica/dp/853990327X/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=33RYODWNJ4EMY&keywords=tdd&qid=1653299859&s=books&sprefix=tdd%2Cstripbooks%2C232&sr=1-2)
 
-[Refatoração](https://www.amazon.com.br/Tdd-Test-Driven-Development-Pratica/dp/853990327X/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=33RYODWNJ4EMY&keywords=tdd&qid=1653299859&s=books&sprefix=tdd%2Cstripbooks%2C232&sr=1-2)
+[Refatoração](https://www.amazon.com.br/Refatora%C3%A7%C3%A3o-Aperfei%C3%A7oando-Design-C%C3%B3digos-Existentes/dp/8575227246)
  
