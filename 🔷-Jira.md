@@ -24,7 +24,7 @@ usamos essa categoria para ser uma caixa de entrada, onde podemos escrever um it
 
 Esse é um tipo de item novo, uma nova funcionalidade no sistema, algo que não vimos e nao trabalhamos antes.
 
-## bug
+## ![image](https://user-images.githubusercontent.com/87145442/169872199-1838b286-5132-4169-b83a-558c5d23709a.png)bug
 
 Essa categoria de item é quando algo já está em produção e encontramos algum problema na funcionalidade, criamos um item com a categoria BUG
 
