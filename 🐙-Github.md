@@ -22,7 +22,7 @@ Como ficaria o nome do projeto tendo os dados do exemplo acima:
 
 fipo-gerenciador-nivy
 
-## Como documentar o novo projeto
+## Como documentar um novo projeto
 
 Um projeto pode ter inumeros tipos de documentações diferentes, mas uma apenas é obrigatória desde o nascimento do projeto. Estamos falando da documentação de Principal
 
