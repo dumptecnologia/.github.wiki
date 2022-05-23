@@ -9,6 +9,7 @@ Para nomear um projeto devemos nos atentar em algumas condições
 * Nome do cliente do qual o projeto vai ser desenvolvido
 * Categoria do projeto
 * Identificação do projeto dentro do segmento
+
 Vamos para o exemplo:
 
 "Fipo" é o nosso cliente
