@@ -18,7 +18,7 @@ Vamos para o exemplo:
 
 3. Identificação do projeto será "nivy"
 
-Como ficaria o nome do projeto tendo os dados do exempo acima:
+Como ficaria o nome do projeto tendo os dados do exemplo acima:
 
 fipo-gerenciador-nivy
 
