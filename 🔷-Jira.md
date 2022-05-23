@@ -30,7 +30,16 @@ Essa categoria de item é quando algo já está em produção e encontramos algu
 
 ## debit
 
-Ainda não ultilizado!
+O que posso considerar como débito técnico:
+
+* arquitetura mal definida
+* dependências cruzadas
+* excesso de dependências
+* bibliotecas desatualizadas
+* falta de testes
+* termos inconsistentes
+* código que quebra com frequência
+* falta de documentação
 
 # Status dos itens
 
