@@ -12,15 +12,15 @@ Para nomear um projeto devemos nos atentar em algumas condições
 
 Vamos para o exemplo:
 
-"Fipo" é o nosso cliente
+1. "Fipo" é o nosso cliente
 
-A categoria do projeto será um "gerenciador"
+2. A categoria do projeto será um "gerenciador"
 
-Identificação do projeto será "nivy"
+3. Identificação do projeto será "nivy"
 
 Como ficaria o nome do projeto tendo os dados do exempo acima:
 
-fipo-gerenciador-nivy
+### fipo-gerenciador-nivy
 
 ## Como documentar o novo projeto
 
