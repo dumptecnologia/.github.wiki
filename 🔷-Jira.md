@@ -41,6 +41,8 @@ O que posso considerar como débito técnico:
 * código que quebra com frequência
 * falta de documentação
 
+# Sprint/Backlog
+
 # Status dos itens
 
 Status dos itens são Tags, todo tipo de Item levam suas tags assim que construidos, por padrão sua primeira tag assim que é criado será "Não Iniciado",
