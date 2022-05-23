@@ -28,7 +28,7 @@ Esse é um tipo de item novo, uma nova funcionalidade no sistema, algo que não 
 
 Essa categoria de item é quando algo já está em produção e encontramos algum problema na funcionalidade, criamos um item com a categoria BUG
 
-## debit
+## ![image](https://user-images.githubusercontent.com/87145442/169872272-aca197f4-0f6e-40dd-8598-31bcdff41ae8.png)debit
 
 O que posso considerar como débito técnico:
 
