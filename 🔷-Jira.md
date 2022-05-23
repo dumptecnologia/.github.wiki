@@ -41,7 +41,7 @@ O que posso considerar como débito técnico:
 * código que quebra com frequência
 * falta de documentação
 
-# Sprint/Backlog
+# Backlog/Sprint
 
 ## backlog
 
