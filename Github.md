@@ -13,7 +13,9 @@ Para nomear um projeto devemos nos atentar em algumas condições
 Vamos para o exemplo:
 
 "Fipo" é o nosso cliente
+
 A categoria do projeto será um "gerenciador"
+
 Identificação do projeto será "nivy"
 
 Como ficaria o nome do projeto tendo os dados do exempo acima:
