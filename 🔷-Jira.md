@@ -43,6 +43,14 @@ O que posso considerar como débito técnico:
 
 # Sprint/Backlog
 
+## backlog
+
+Backlog é uma lista de tarefas que representa um trabalho notável em um projeto. Normalmente, um projeto teria pendências no backlog e você poderia adicionar essas pendências a uma sprint para que a equipe pudesse trabalhar nelas.
+
+## sprint
+
+uma sprint é um período de tempo fixo em um ciclo de desenvolvimento contínuo, no qual as equipes concluem o trabalho a partir do backlog do produto. Em geral, no final da sprint, a equipe vai ter criado e implementado um incremento de produto funcional.
+
 # Status dos itens
 
 Status dos itens são Tags, todo tipo de Item levam suas tags assim que construidos, por padrão sua primeira tag assim que é criado será "Não Iniciado",
