@@ -1,3 +1,14 @@
+# Resumo dos Itens
+
+Quando criamos um item, devemos informar um resumo do que esse item se trata, temos padrões a serem seguidos no resumo.
+* Uma explicação breve de que se trata o item
+* a descrição deve informar qual projeto devemos atuar e a breve explicação
+um exemplo de uma descrição:
+
+"nivy - devemos informar um comentario quando a tarefa for cancelada"
+nivy = Projeto que se deve atuar
+seguido da descrição do que se deve fazer
+
 # Tipos de itens
 
 Os Itens são as tarefas que devemos executar ao longo da semana
