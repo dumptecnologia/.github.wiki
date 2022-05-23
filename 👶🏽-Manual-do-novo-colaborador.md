@@ -6,36 +6,44 @@ A nossa parceria está começando e temos certeza que o sucesso será garantido,
 Seja bem-vindo!
 
 # Conceitos
+
 ##Missão
+
 Prover soluções inteligentes e de qualidade em nossos projetos, impactando positivamente os resultados dos nossos clientes, colaboradores e parceiros, preparando-os para as aventuras do futuro, com total compromisso e inovação.
 
 ##Visão
+
 Ser uma empresa com objetivos sólidos, lucrativa com pensamento inovador, que proporcione qualidade de vida aos colaboradores, e resultados positivos para os clientes.
 
 ##Valores
+
 A Dump tem como base dos seus valores, quatro pilares, que são a transparência, confiabilidade, respeito e responsabilidade, acreditamos no potencial de cada colaborador.
 
 ##Pilares
 
 ###Transparência
+
 Focamos em manter nossos clientes por dentro de tudo que acontece com os projetos. Acreditamos que a transparência precisa fazer parte de qualquer entidade.
 
-##Confiabilidade
+###Confiabilidade
+
 A confiança é um dos mais importantes pilares da Dump, isso torna as relações entre nossos parceiros sólida.
 
-##Respeito
+###Respeito
+
 Todas as relações precisam de respeito, acreditamos que isso nos une e nos aproxima do que almejamos. O pilar do respeito é essencial, trazendo um ambiente saudável e pacifico.
 
-##Responsabilidade
+###Responsabilidade
+
 É a chave para tudo que deu certo até hoje, do nosso ponto de vista, ser responsável faz parte do core da Dump.
 
 # Metodologia
 
 # Guias para leitura
 
-###Livros
+##Livros
 
-####Desenvolvimento de software
+###Desenvolvimento de software
 
 Os livros dessa categoria são importantes mas indifere de uma linguagem de programação
 
