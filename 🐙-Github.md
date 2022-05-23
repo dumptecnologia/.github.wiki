@@ -33,7 +33,7 @@ Geralmente se evita armazenar ativos que são produto do build/processo de compi
 
 ## Logs do sistema
 
-Esses arquivos não devem ser versionados, pois eles não contribuim para a história do projeto
+Esses arquivos não devem ser versionados, pois eles não contribuem para a história do projeto
 
 ## Senhas da empresa ou dados comporativos frageis
 
