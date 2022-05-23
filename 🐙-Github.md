@@ -20,7 +20,7 @@ Vamos para o exemplo:
 
 Como ficaria o nome do projeto tendo os dados do exempo acima:
 
-### fipo-gerenciador-nivy
+fipo-gerenciador-nivy
 
 ## Como documentar o novo projeto
 
