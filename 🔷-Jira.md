@@ -15,7 +15,7 @@ Projeto que se deve atuar - seguido da descrição do que se deve fazer
 Os Itens são as tarefas que devemos executar ao longo da semana
 Todos os nossos itens são organizadas em uma sprint semanal e dividimos os itens em algumas categorias
 
-## ![image](https://user-images.githubusercontent.com/87145442/169871678-be85406a-bd76-4e5d-8b08-0c702bf0a3b5.png) draft 
+## ![image](https://user-images.githubusercontent.com/87145442/169871932-28f4dd10-a19f-4022-8368-95df7d2d80af.png) draft 
 
 Draft no português "esboço", são os itens que adicionamos mas ainda nao sabemos de que categoria ele se encaixa
 usamos essa categoria para ser uma caixa de entrada, onde podemos escrever um item rapido com a categoria draft para ser editado depois.
