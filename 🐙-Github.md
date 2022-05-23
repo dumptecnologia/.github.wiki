@@ -24,6 +24,48 @@ fipo-gerenciador-nivy
 
 ## Como documentar o novo projeto
 
+Um projeto pode ter inumeros tipos de documentações diferentes, mas uma apenas é obrigatória desde o nascimento do projeto. Estamos falando da documentação de Principal
+
+### Markdown
+
+Por Padrão todo projeto da Dump é documentado com a linguagem de marcação markdown, é importante que você saiba usar isso!
+
+Vou deixar um guia basico do Markdown abaixo para você
+
+* [Markdown Basic Guide](https://docs.pipz.com/central-de-ajuda/learning-center/guia-basico-de-markdown#open)
+
+### Documentação Principal
+
+A documentação principal é dividita em tópicos
+
+#### Apresentação do projeto
+
+Com o nome o titulo do projeto em evidencia, teremos que fazer uma breve descrição do que se trata e o resultado que entrega a aplicação para o cliente.
+
+#### Tecnologias aplicadas
+
+Nesse tópico faleremos de uma ou mais tecnologias que merecem ênfase, pode ser uma lib que resolve um problema interessante no projeto, uma inteligencia artificial como GPT3 ou V8, frameworks etc...
+
+#### Dependencias da aplicação
+
+As dependencias são todas as coisas que precisam estar instaladas/coexistir em conjunto com a aplicação.
+
+#### Passo a passo de como subir o projeto
+
+Aqui faremos um passo a passo de como subir o projeto, descreveremos detalhadamente todos os comandos que devem ser ultilizados desde a hora de clonar o repositorio do projeto na sua maquina até a aplicação funcionando por completo.
+
+#### Dependencia de serviços externos
+
+Nesse tópico descreveremos, se houver, a dependencia de serviços externo, como API por exemplo. Informaremos as rotas ultilizadas e o formato da comunicação entre ambas.
+
+#### Diagrama do fluxo da aplicação
+
+É um recurso gráfico bastante didático, cujos desenhos explicam vários aspectos do projeto de maneira direta e visual.
+Usamos uma linguagem padrão para criar esses gráficos.
+
+[Mermaid](https://mermaid-js.github.io/mermaid/#/) é a linguagem padão para graficos
+[Live Editor Mermaid](https://mermaid-js.github.io/mermaid-live-editor/) isso deixa as coisas um pouco mais faceis agora!
+
 # O que não versionar
 
 ## Arquivos Binarios
