@@ -7,8 +7,7 @@ um exemplo de uma descrição:
 
 "nivy - devemos informar um comentario quando a tarefa for cancelada"
 
-nivy = Projeto que se deve atuar
-seguido da descrição do que se deve fazer
+Projeto que se deve atuar - seguido da descrição do que se deve fazer
 
 # Tipos de itens
 
