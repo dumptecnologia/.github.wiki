@@ -6,6 +6,7 @@ Quando criamos um item, devemos informar um resumo do que esse item se trata, te
 um exemplo de uma descrição:
 
 "nivy - devemos informar um comentario quando a tarefa for cancelada"
+
 nivy = Projeto que se deve atuar
 seguido da descrição do que se deve fazer
 
