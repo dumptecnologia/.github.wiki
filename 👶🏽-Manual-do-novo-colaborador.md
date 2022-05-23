@@ -34,6 +34,7 @@ Todas as relações precisam de respeito, acreditamos que isso nos une e nos apr
 # Guias para leitura
 
 ###Livros
+
 ####Desenvolvimento de software
 
 Os livros dessa categoria são importantes mas indifere de uma linguagem de programação
