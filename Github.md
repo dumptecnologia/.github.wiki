@@ -4,6 +4,21 @@ O [Git](https://git-scm.com/) é uma ferramenta incrivelmente poderosa de contro
 
 ## Nomeando um novo projeto
 
+Para nomear um projeto devemos nos atentar em algumas condições
+
+* Nome do cliente do qual o projeto vai ser desenvolvido
+* Categoria do projeto
+* Identificação do projeto dentro do segmento
+Vamos para o exemplo:
+
+"Fipo" é o nosso cliente
+A categoria do projeto será um "gerenciador"
+Identificação do projeto será "nivy"
+
+Como ficaria o nome do projeto tendo os dados do exempo acima:
+
+fipo-gerenciador-nivy
+
 ## Como documentar o novo projeto
 
 # O que não versionar
