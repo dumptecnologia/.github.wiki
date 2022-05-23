@@ -37,4 +37,4 @@ Tag esperada quando não temos mais passos para esta tarefa, a mesma já foi con
 
 ## Transbordado
 
-Nossas Tarefas são reorganizadas semanalmente, toda a segunda feira. Ultilizamos essa Tag para tarefas que não foram concluidas dentro da semana, a tarefa leva a Tag Transbordado, significa que a tarefa transbordou de uma semana de trabalho para a outra semana
+Nossas Tarefas são reorganizadas semanalmente, toda a segunda feira. Ultilizamos essa Tag para tarefas que não foram concluidas dentro da semana, a tarefa leva a Tag Transbordado, significa que a tarefa não foi concluida e a mesma transbordou de uma semana de trabalho para a outra semana
