@@ -2,8 +2,9 @@
 
 Quando criamos um item, devemos informar um resumo do que esse item se trata, temos padrões a serem seguidos no resumo.
 * Uma explicação breve de que se trata o item
-* a descrição deve informar qual projeto devemos atuar e a breve explicação
-um exemplo de uma descrição:
+* a descrição deve informar qual projeto devemos atuar e a breve explicação.
+
+Um exemplo de uma descrição:
 
 "nivy - devemos informar um comentario quando a tarefa for cancelada"
 
