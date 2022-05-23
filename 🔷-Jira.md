@@ -49,7 +49,8 @@ Backlog é uma lista de tarefas que representa um trabalho notável em um projet
 
 ## sprint
 
-uma sprint é um período de tempo fixo em um ciclo de desenvolvimento contínuo, no qual as equipes concluem o trabalho a partir do backlog do produto. Em geral, no final da sprint, a equipe vai ter criado e implementado um incremento de produto funcional.
+uma sprint é um período de tempo fixo em um ciclo de desenvolvimento contínuo, no qual as equipes concluem o trabalho a partir do backlog do produto.
+nossa sprint tem um periodo de uma (1) semana
 
 # Status dos itens
 
