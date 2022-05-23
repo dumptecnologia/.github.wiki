@@ -1,11 +1,29 @@
 # Tipos de itens
 
+Os Itens são as tarefas que devemos executar ao longo da semana
+Todos os nossos itens são organizadas em uma sprint semanal e dividimos os itens em algumas categorias
+
 ## draft
+
+Draft no português "esboço", são os itens que adicionamos mas ainda nao sabemos de que categoria ele se encaixa
+usamos essa categoria para ser uma caixa de entrada, onde podemos escrever um item rapido com a categoria draft para ser editado depois.
+
 ## feature
+
+Esse é um tipo de item novo, uma nova funcionalidade no sistema, algo que não vimos e nao trabalhamos antes.
+
 ## bug
+
+Essa categoria de item é quando algo já está em produção e encontramos algum problema na funcionalidade, criamos um item com a categoria BUG
+
 ## debit
 
+Ainda não ultilizado!
+
 # Status dos itens
+
+Status dos itens são Tags, todo tipo de Item levam suas tags assim que construidos, por padrão sua primeira tag assim que é criado será "Não Iniciado",
+abaixo deixamos uma breve descrição sobre o que significa cada Tag
 
 ## Não iniciado
 
