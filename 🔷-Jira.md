@@ -15,20 +15,20 @@ Projeto que se deve atuar - seguido da descrição do que se deve fazer
 Os Itens são as tarefas que devemos executar ao longo da semana
 Todos os nossos itens são organizadas em uma sprint semanal e dividimos os itens em algumas categorias
 
-## ![image](https://user-images.githubusercontent.com/87145442/169871932-28f4dd10-a19f-4022-8368-95df7d2d80af.png) draft 
+## ![image](https://user-images.githubusercontent.com/87145442/169872562-88dcaee8-eb69-4e6a-a2a2-35fa10ca2d3c.png) draft 
 
 Draft no português "esboço", são os itens que adicionamos mas ainda nao sabemos de que categoria ele se encaixa
 usamos essa categoria para ser uma caixa de entrada, onde podemos escrever um item rapido com a categoria draft para ser editado depois.
 
-## ![image](https://user-images.githubusercontent.com/87145442/169872037-0c70d675-419c-42fc-943a-5fd6a528c25d.png) feature
+## ![image](https://user-images.githubusercontent.com/87145442/169872456-9fadd09d-a324-4ab0-86f6-e4a269785b17.png) feature
 
 Esse é um tipo de item novo, uma nova funcionalidade no sistema, algo que não vimos e nao trabalhamos antes.
 
-## ![image](https://user-images.githubusercontent.com/87145442/169872199-1838b286-5132-4169-b83a-558c5d23709a.png) bug
+## ![image](https://user-images.githubusercontent.com/87145442/169872676-47e1e955-0567-4f3e-818c-bc391597cc0e.png) bug
 
 Essa categoria de item é quando algo já está em produção e encontramos algum problema na funcionalidade, criamos um item com a categoria BUG
 
-## ![image](https://user-images.githubusercontent.com/87145442/169872272-aca197f4-0f6e-40dd-8598-31bcdff41ae8.png) debit
+## ![image](https://user-images.githubusercontent.com/87145442/169872798-b886f3e4-349e-41f0-886f-060270cd5039.png) debit
 
 O que posso considerar como débito técnico:
 
