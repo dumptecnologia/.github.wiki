@@ -17,6 +17,9 @@ Todos os nossos itens são organizadas em uma sprint semanal e dividimos os iten
 
 ## draft
 
+![image](https://user-images.githubusercontent.com/87145442/169871678-be85406a-bd76-4e5d-8b08-0c702bf0a3b5.png)
+
+
 Draft no português "esboço", são os itens que adicionamos mas ainda nao sabemos de que categoria ele se encaixa
 usamos essa categoria para ser uma caixa de entrada, onde podemos escrever um item rapido com a categoria draft para ser editado depois.
 
