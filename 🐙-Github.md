@@ -66,6 +66,10 @@ Usamos uma linguagem padrão para criar esses gráficos.
 [Mermaid](https://mermaid-js.github.io/mermaid/#/) é a linguagem padão para graficos
 [Live Editor Mermaid](https://mermaid-js.github.io/mermaid-live-editor/) isso deixa as coisas um pouco mais faceis agora!
 
+##### Exemplo de uma documentação de projeto.
+
+[Documentação Padrão](https://github.com/dumptecnologia/fipo-bot-conectividade-social/blob/main/README.md)
+
 # O que não versionar
 
 ## Arquivos Binarios
