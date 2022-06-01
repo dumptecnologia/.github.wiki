@@ -1,4 +1,4 @@
-## Ter repositórios dentro de um repositório pai e dar push automaticamente!
+## Repositórios dentro de um repositório e sincronização automatica
 
 Guia rápido para aplicar o conceito de sub pastas como repositório e sincronizando automaticamente. 
 
