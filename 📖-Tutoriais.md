@@ -35,7 +35,7 @@ git subtree add --prefix --prefix src/Http git@github.com:dump-components/php-ht
 git subtree push --prefix src/Http git@github.com:dump-components/php-http.git main
 ```
 
-Agora seu repositório tem uma referencia a `subtree`, agora vamos automatizar o processo de push dela usando uma action do github. 
+Agora seu repositório tem uma referencia a `subtree`,vamos automatizar o processo de push dela usando uma action do github. 
 
  3. Escreva uma action com as informações da sincronização, essa irá rodar cada vez que o repositório tiver um `push`, a action ira verificar se teve alterações na `subtree` e dará `git subtree push` automaticamente. 
 ```yml
@@ -60,6 +60,7 @@ jobs:
 ```
 
 ### Leia mais
+ - [NxtLvLSoftware/git-subtree-action](https://github.com/NxtLvLSoftware/git-subtree-action)
  - [Git Subtree Basics](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
  - Sobre Git Submodules
    - [Git Tools - Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
