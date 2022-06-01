@@ -62,7 +62,4 @@ jobs:
 ### Leia mais
  - [NxtLvLSoftware/git-subtree-action](https://github.com/NxtLvLSoftware/git-subtree-action)
  - [Git Subtree Basics](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
- - Sobre Git Submodules
-   - [Git Tools - Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
-   - [Utilizando o Git Submodules](https://imasters.com.br/desenvolvimento/utilizando-o-git-submodules)
 
