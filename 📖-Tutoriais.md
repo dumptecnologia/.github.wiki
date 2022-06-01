@@ -20,7 +20,7 @@ dumptecnologia/php-framework
 
 O exemplo foi tirado do nosso repositório [dumptecnologia/php-framework](https://github.com/dumptecnologia/php-framework) que contém essa implementação.
 
-## Vamos lá
+### Vamos lá
 
 Por padrão, `Git subtree` requer comandos adicionais para pode sincronizar ou clonar, para entender como isso funciona, pare um pouquinho e [leia o guia básico da subtree](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202), para contornar isso, podemos fazer uma configuração no [GitHub Actions](https://docs.github.com/pt/actions) para automatizar o processo de sincronização, fazendo com que você de `push` no repositório pai e ele atualize os repositórios da `subtree` automaticamente. Essa é a mesma ideia que o Laravel usa em seu framework, tendo [projetos para cada pacote](https://github.com/illuminate) e um [projeto pai gerenciando tudo](https://github.com/laravel/framework). 
 
