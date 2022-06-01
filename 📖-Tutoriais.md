@@ -1,4 +1,4 @@
-## Repositórios dentro de um repositório e sincronização automatica
+## Repositórios dentro de um repositório com sincronização automática
 
 Guia rápido para aplicar o conceito de sub pastas como repositório e sincronizando automaticamente. 
 
