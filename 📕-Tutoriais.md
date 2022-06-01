@@ -59,7 +59,7 @@ jobs:
           force: true
 ```
 
-### Leia mais
+### Referências
  - [NxtLvLSoftware/git-subtree-action](https://github.com/NxtLvLSoftware/git-subtree-action)
  - [Git Subtree Basics](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
 
