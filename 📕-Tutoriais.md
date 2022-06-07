@@ -27,7 +27,7 @@ Por padrão, `Git subtree` requer comandos adicionais para pode sincronizar ou c
 
  1. Adicione uma pasta como um [`git subtree`](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
 ```shell
-git subtree add --prefix --prefix src/Http git@github.com:dump-components/php-http.git main --squash
+git subtree add --prefix src/Http git@github.com:dump-components/php-http.git main --squash
 ```
 
  2. De `push` no repositório para atualizar com a informação da nova `subtree`
