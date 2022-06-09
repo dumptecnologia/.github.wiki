@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/dumptecnologia/.github/wiki)<br/>
+### [🏠 Home](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home)<br/>
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BBMetodologia)<br/>
 ### [👶🏽 Manual do novo colaborador](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-novo-colaborador)<br/>
 ### [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)<br/>
