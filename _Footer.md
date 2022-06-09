@@ -1,1 +1,1 @@
-Copyright © 2022 Dump Serviços em Tecnologia LTDA |  [Termos de uso](https://github.com/dumptecnologia/.github/wiki/terms-and-conditions)
+Copyright © 2022 Dump Serviços em Tecnologia LTDA |  [Termos de uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%9C-Termos-de-uso)
