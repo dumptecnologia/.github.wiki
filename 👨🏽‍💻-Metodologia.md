@@ -1,4 +1,4 @@
-# 👨🏽‍💻 <br>
+# 👨🏽‍💻
 > #### Essa pagina visa organizar e estruturar a metodologia de trabalho da Dump, a fim de documentar os padrões dos projetos e processos do dia a dia.
 
 ## Introdução
@@ -8,3 +8,38 @@ A [padronização de processos](https://blog-pt.checklistfacil.com/padronizacao-
 Isso se dá porque, quando não há um padrão, a tendência é que as equipes atuem de formas distintas, sem uma organização aparente. Desta forma, com o tempo, projetos comecem a ficar confusos, a troca de projetos e manutenção também são afetados pois acabamos levando mais tempo para localizar e intender certos fluxos. 
 
 Conforme você avançar por essa wiki, verá em vários momentos hiperlinks que vão apontar para leitura adicional do conteúdo falado, ou artigos relacionados. É importante ter em mente que esses conteúdos são complementares a essa documentação, logo, a leitura deles se torna imprescindível para entendimento completo do que esta sendo abordado. Um exemplo claro é o começo dessa introdução, que no caso contem um artigo sobre gestão de processos, texto do qual este foi baseado. 
+
+<br><br>
+
+## Fluxo de trabalho e dia a dia
+
+<br><br>
+## Projetos
+
+<br><br>
+## Componentes
+
+<br><br>
+## Código em Inglês x Português 
+
+<br><br>
+## Git
+
+<br><br>
+## RFC
+
+<br><br>
+## Style Code
+
+
+
+
+
+
+
+
+
+
+
+
+
