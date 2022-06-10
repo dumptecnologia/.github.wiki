@@ -19,7 +19,6 @@ As issues são categorizadas por tipo(`feature`, `bug`, `debit`) e priorizadas c
 Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta para gerenciar nosso fluxo, para se aprofundar e entender mais nessas questões leia a [nossa documentação sobre o 🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔷-Jira), nela você vai conhecer e se familiarizar com os itens de trabalho, tipos e status das tarefas desenvolvidas. 
 
 ![scrum-dark-theme](https://user-images.githubusercontent.com/41749399/173139088-d66866dc-7872-448e-883d-62a305788958.png#gh-dark-mode-only)
-![scrum-light-theme](https://user-images.githubusercontent.com/41749399/173139279-3147dc08-dec8-4179-beec-22efb25b58af.png#gh-light-mode-only)
 
 <br><br>
 ## Projetos
