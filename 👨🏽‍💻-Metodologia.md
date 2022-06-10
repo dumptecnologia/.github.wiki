@@ -16,7 +16,7 @@ Usamos uma variação do [Scrum ](https://www.youtube.com/watch?v=3aCww_1RnL0) p
 
 As issues são categorizadas por tipo(`feature`, `bug`, `debit` ou `draft`) e priorizadas com o Negocio toda semana, issues que não entraram na sprint são mantidas no nosso [Product Backlog](https://www.voitto.com.br/blog/artigo/product-backlog) onde serão reavaliadas para entrada na próxima sprint. 
 
-Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta para gerenciar nosso fluxo, para se aprofundar mais nessas questões leia a nossa documentação sobre o fluxo no [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%B7-Jira).
+Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta para gerenciar nosso fluxo, para se aprofundar e entender mais nessas questões leia a nossa documentação sobre o [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔷-Jira), nela você vai conhecer e se familiarizar com os items de trabalho, tipos e status das tarefas desenvolvidas. 
 
 
 <br><br>
