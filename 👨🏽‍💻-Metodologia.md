@@ -21,10 +21,10 @@ Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta
 ![scrum-dark-theme](https://user-images.githubusercontent.com/41749399/173139088-d66866dc-7872-448e-883d-62a305788958.png#gh-dark-mode-only)
 
 <br><br>
-## Projetos
+## Projetos e Repositórios
 
-<br><br>
-## Componentes
+A Dump tem dois repositórios principais de código, o [Dump Tecnologia (/dumptecnologia)](https://github.com/dumptecnologia) onde deixamos os projetos principais da empresa e dos clientes, e o [The Dump Components (/dump-components)](https://github.com/dump-components) que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
+
 
 <br><br>
 ## Código em Inglês x Português 
