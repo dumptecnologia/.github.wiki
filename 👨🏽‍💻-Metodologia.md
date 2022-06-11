@@ -23,7 +23,7 @@ Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta
 <br><br>
 ## Projetos e Repositórios
 
-A Dump tem dois repositórios principais de código, o [Dump Tecnologia (`/dumptecnologia`)](https://github.com/dumptecnologia) onde deixamos os projetos principais da empresa e dos clientes, e o [The Dump Components (`/dump-components`)](https://github.com/dump-components) que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
+A Dump tem dois repositórios principais de código, o [Dump Tecnologia `/dumptecnologia`](https://github.com/dumptecnologia) onde deixamos os projetos principais da empresa e dos clientes, e o [The Dump Components `/dump-components`](https://github.com/dump-components) que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
 
 
 <br><br>
