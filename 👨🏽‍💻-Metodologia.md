@@ -18,12 +18,22 @@ As issues são categorizadas por tipo(`feature`, `bug`, `debit`) e priorizadas c
 
 Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta para gerenciar nosso fluxo, para se aprofundar e entender mais nessas questões leia a [nossa documentação sobre o 🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔷-Jira), nela você vai conhecer e se familiarizar com os itens de trabalho, tipos e status das tarefas desenvolvidas. 
 
-![scrum-dark-theme](https://user-images.githubusercontent.com/41749399/173139088-d66866dc-7872-448e-883d-62a305788958.png#gh-dark-mode-only)
+![scrum-dark-theme](https://user-images.githubusercontent.com/41749399/173139088-d66866dc-7872-448e-883d-62a305788958.png)
 
 <br><br>
-## Projetos e Repositórios
+## Repositórios
 
 A Dump tem dois repositórios principais de código, o [Dump Tecnologia `/dumptecnologia`](https://github.com/dumptecnologia) onde deixamos os projetos principais da empresa e dos clientes, e o [The Dump Components `/dump-components`](https://github.com/dump-components) que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
+
+Hoje usamos o [Github](https://github.com) como serviço principal para armazenar nossos projetos.
+
+Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-que-e-software-livre#:~:text=Software%20Livre%20(Free%20Software)%20%C3%A9,mudar%20e%20melhorar%20o%20software.), pois utilizamos e ganhamos dinheiro com eles, logo, nada mais justo que nossos projetos de apoio ou imagens docker, por exemplo, possam ser usados e compartilhados com a comunidade. Projetos de clientes DEVE ser por padrão `privados`, exceções podem ocorrer caso a caso, mais tenha em mente que na criação de um projeto para algum cliente, o mesmo DEVE estar como `privado` nas configurações do repositório. Projetos de apoio, repositório de compartilhamento de pacotes ou imagens docker, DEVE estar como `publico`, incentivamos a qualquer um mandar seu [PR](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) e contribuir com melhorias, documentação e sugestão.  
+
+
+<br><br>
+## Projetos
+
+
 
 
 <br><br>
