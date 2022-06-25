@@ -5,6 +5,8 @@ manual para ser sempre consultado.
 
 Fique a vontade para enviar suas contribuições 🧡
 
+> _A qualidade da DUMP é a minha chatice. — Medeiros, Douglas 2022_
+
 ## Time
 
 |                                                                                                                     |                          |                             |                            |
