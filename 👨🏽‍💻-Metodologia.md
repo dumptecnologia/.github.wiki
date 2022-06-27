@@ -36,7 +36,8 @@ Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-qu
 ## Projetos
 
 
-
+<br><br>
+## Seja um escoteiro 
 
 <br><br>
 ## Código em Inglês x Português 
