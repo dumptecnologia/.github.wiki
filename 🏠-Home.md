@@ -4,9 +4,9 @@ Essa wiki visa documentar, organizar e ser o ponto de verdade sobre as metodolog
 manual para ser sempre consultado.
 
 Fique a vontade para enviar suas contribuições 🧡
-
-> _A qualidade da DUMP é a minha chatice. — Medeiros, Douglas 2022_
-
+<br><br>
+> _**A qualidade da DUMP é a minha chatice.** <br> — Medeiros, Douglas 2022_
+<br><br>
 ## Time
 
 |                                                                                                                     |                          |                             |                            |
