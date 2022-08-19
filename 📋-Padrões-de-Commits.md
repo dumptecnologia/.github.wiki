@@ -1,6 +1,5 @@
-<h1 align="center">
-📄<br>Introdução
-</h1>
+
+📄# Introdução
 
 De acordo com a documentação do **Conventional Commits**, Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define  um conjunto de regras para criar um histórico de commit explícito, o que facilita a criação de ferramentas automatizadas.
 
