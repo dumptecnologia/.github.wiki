@@ -42,6 +42,28 @@ Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-qu
 <br><br>
 ## Código em Inglês x Português 
 
+### Descrever certas ações em inglês é bem mais fácil, ex:
+
+```php
+setName(string name)
+
+```
+
+Já em português:
+
+- `setNome`, mistura inglês com português.
+- `setarNome`, neologismo na palavra *setar*.
+- `atribuirNome`, um pouco grande de escrever/ler além de abrir espaço para certas variações (`preencherNome`, `colocarNome`, etc).
+
+Além de outras vantagens (em inglês):
+
+- Possibilidade de qualquer um (diferentes nacionalidades) trabalhar no seu código (essencial se open source).
+- Fica bem mais coerente com os nomes das APIs/frameworks que você utilizará, que provavelmente estarão em inglês.
+
+Enfim, no final das contas, escrever inglês é vantajoso em minha opnião. Mas para isso o resto da seu time tem que saber escrever/ler bem em inglês (para não ser mais uma dificuldade).
+
+E claro, **seja consistente**. Assuma uma forma em seu projeto e a mantenha.
+
 <br><br>
 ## Git
 
