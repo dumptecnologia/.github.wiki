@@ -32,7 +32,11 @@ Hoje usamos o [Github](https://github.com/) como serviço principal para armaz
 
 Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-que-e-software-livre#:~:text=Software%20Livre%20(Free%20Software)%20%C3%A9,mudar%20e%20melhorar%20o%20software.), pois utilizamos e ganhamos dinheiro com eles, logo, nada mais justo que nossos projetos de apoio ou imagens docker, por exemplo, possam ser usados e compartilhados com a comunidade. Projetos de clientes DEVE ser por padrão `privado`, exceções podem ocorrer caso a caso, mais tenha em mente que na criação de um projeto para algum cliente, o mesmo DEVE estar como `privado` nas configurações do repositório. Projetos de apoio, repositório de compartilhamento de pacotes ou imagens docker, DEVE estar como `publico`, incentivamos a qualquer um mandar seu [PR](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) e contribuir com melhorias, documentação e sugestão.
 
-### Fluxo de trabalho de um branch de recurso do Git
+
+<br><br>
+## Trabalhando no repositório do projeto
+
+### Fluxo de trabalho de uma branch por tarefa usando Git
 
 A ideia central por trás do Fluxo de trabalho de ramificação de recursos é que todo desenvolvimento de recursos deve ocorrer em uma ramificação dedicada em vez de na ramificação `principal`. Esse encapsulamento facilita para vários desenvolvedores trabalharem em um recurso particular sem perturbar a base de código principal. Além disso, ele indica que a ramificação `principal` nunca deve conter código quebrado, o que é uma enorme vantagem para ambientes de integração contínua.
 
@@ -199,9 +203,6 @@ Vá mais fundo nos fluxos de trabalho do Git lendo o tutorial abrangente do [Fl
 
 
 <br><br>
-## Seja um escoteiro 
-
-<br><br>
 ## Código em Inglês x Português 
 
 ### Descrever certas ações em inglês é bem mais fácil, ex:
@@ -225,6 +226,9 @@ Além de outras vantagens (em inglês):
 Enfim, no final das contas, escrever inglês é vantajoso em minha opnião. Mas para isso o resto da seu time tem que saber escrever/ler bem em inglês (para não ser mais uma dificuldade).
 
 E claro, **seja consistente**. Assuma uma forma em seu projeto e a mantenha.
+
+<br><br>
+## Seja um escoteiro 
 
 <br><br>
 ## RFC
