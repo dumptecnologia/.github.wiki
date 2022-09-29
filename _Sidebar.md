@@ -2,6 +2,7 @@
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
 ### [👶🏽 Manual do Novo Colaborador](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-novo-colaborador)
 ### [📋 Padrões de Commits](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
+### [📋 Convenção de Projeto](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
 ### [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)
 ### [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%B7-Jira)
 ### [📕 Tutoriais](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais)
