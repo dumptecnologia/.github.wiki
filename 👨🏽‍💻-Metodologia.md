@@ -252,6 +252,38 @@ E se a aplicação não possui testes ou tem uma cobertura baixa de testes, pode
 <br><br>
 ## RFC
 
+### **O que é um RFC?**
+
+O RFC reúne dezenas de publicações que documentam padrões, serviços, protocolos e outras informações técnicas oficiais da rede mundial de computadores. Os arquivos estão em poder da IETF, grupo internacional aberto composto por técnicos, agências, fabricantes e pesquisadores que ajudam no desenvolvimento dos padrões da internet.
+
+Cada RFC deve detalhar o funcionamento de todos os aspectos do protocolo proposto. O RFC 3286, por exemplo, possui todas as especificações necessárias para a implementação do controle de fluxo de dados, permitindo a operação de plataformas de streaming como [YouTube](https://canaltech.com.br/empresa/youtube/?utm_source=linkagem&utm_medium=artigo&utm_campaign=-site-empresa-linkagem-artigo&utm_content=24827494) e Vimeo.
+
+***RFCs são documentos criados para especificar padrões técnicos da internet (Imagem: Priscilla Du Preez/Unsplash)***
+
+### **Status de RFC**
+
+Os RFCs são atribuídos a um tipo específico de status de acordo com a padronização de seu respectivo protocolo. Alguns podem ser regionais e exclusivos de um país, enquanto outros possuem um padrão global que se aplica a todos. São eles:
+
+- Informacional (Informational);
+- Experimental;
+- Melhor Prática Atual (Best Current Practice);
+- Trilha dos Padrões (Standards Track);
+- Proposto (Proposed Standard);
+- Rascunho (Draft Standard);
+- Padrão da Internet (Internet Standard);
+- Histórico (Historic).
+
+### **Exemplos de RFCs**
+
+Os primeiros RFCs foram publicados em 1969. Muitos deles, como o HTTP e o DNS, chegaram bem depois do RFC1 (o primeiro Request for Comments), porém o formato padrão de texto dos documentos praticamente não foi alterado desde a criação do protocolo.
+
+### **Novos e velhos RFCs**
+
+O número de um RFC é único e nunca é alterado. Se por algum motivo o padrão precisar de atualizações, então. IETF gera um novo RFC com melhorias, mas mantendo as características do modelo original.
+
+Quando um novo arquivo é gerado, ele ganha o nome de *Request for Change* (pedido para mudança, no português). Caso seja aprovado pelo Comitê, esse documento se torna uma nova RFC, com uma numeração diferente da original que não é excluída.
+
+
 <br><br>
 ## Style Code
 
