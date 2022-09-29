@@ -228,7 +228,7 @@ Enfim, no final das contas, escrever inglês é vantajoso em minha opnião. Mas 
 E claro, **seja consistente**. Assuma uma forma em seu projeto e a mantenha.
 
 <br><br>
-### A Regra do Bom Escoteiro
+## A Regra do Bom Escoteiro
 
 > ***Uma forma simples e eficaz de melhorar a qualidade do seu código legado!***
 
