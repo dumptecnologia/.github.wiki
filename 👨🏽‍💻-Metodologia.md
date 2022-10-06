@@ -47,19 +47,22 @@ Encapsular o desenvolvimento de recursos também permite aproveitar solicitaçõ
 
 ### Como funciona
 
-O fluxo de trabalho da ramificação de recursos pressupõe um repositório central, e a ramificação `homolog` representa o histórico oficial do projeto. Em vez de fazer o commit direto na ramificação `homolog` local, os desenvolvedores criam uma nova ramificação sempre que começam a trabalhar em um novo recurso. As ramificações dos recursos serão sempre os mesmos nomes das issues criadas no jira, inclusive, na descrição de cada issue do jira contem um local chamado Criar branch, que permite copiar o comando completo ***git checkout -b FIPO-282-ambiente-de-homolog-nao-pode-fazer-as-tarefas-de-fato***, você poderá usar isso diretamente no seu terminal do projeto. A ideia é dar um objetivo claro e bastante focado a cada ramificação. O Git não faz distinção técnica entre a ramificação `homolog` e as de recursos, então os desenvolvedores podem editar, preparar e fazer o commit de alterações em uma ramificação de recurso.
+O fluxo de trabalho da ramificação de recursos pressupõe um repositório central, e a ramificação `homolog` representa o histórico oficial do projeto. Em vez de fazer o commit direto na ramificação `homolog` local, os desenvolvedores criam uma nova ramificação sempre que começam a trabalhar em um novo recurso. As ramificações dos recursos serão sempre os mesmos nomes das issues criadas no jira, inclusive, na descrição de cada issue do jira contem um local chamado Criar branch, que permite copiar o comando completo ***git checkout -b FIPO-282-descricao-da-tarefa-no-jira***, você poderá usar isso diretamente no seu terminal do projeto. A ideia é dar um objetivo claro e bastante focado a cada ramificação. O Git não faz distinção técnica entre a ramificação `homolog` e as de recursos, então os desenvolvedores podem editar, preparar e fazer o commit de alterações em uma ramificação de recurso.
 
 Além disso, as ramificações de recursos podem (e devem) ser enviadas para o repositório central. Assim é possível compartilhar um recurso com outros desenvolvedores sem tocar em nenhum código oficial. Uma vez que a `homolog` é a única ramificação “especial”, o armazenamento de várias ramificações de recursos no repositório central não apresenta problemas. Com certeza, essa também é uma maneira conveniente de fazer backup das commits locais de todos. A seguir, é apresentado um passo a passo do ciclo de vida de uma ramificação de recursos.
 
-### Comece com a ramificação principal
+### Comece criando uma ramificação apartir da ramificação homolog
 
-Todas as ramificações de recursos são criadas a partir do último estado de código de um projeto. Este guia pressupõe que a manutenção e a atualização disso sejam feitas na ramificação `principal`.
+Todas as ramificações de recursos são criadas a partir do último estado de código de um projeto. Este guia pressupõe que a manutenção e a atualização disso sejam feitas na ramificação `homolog`.
 
-`git checkout main
-git fetch origin 
-git reset --hard origin/main`
+```shell
+git checkout homolog
+git fetch --all
+git pull
+git checkout -b FIPO-282-descricao-da-tarefa-no-jira
+```
 
-Essa ação muda o repositório para a ramificação `principal`, obtém os commits mais recentes e redefine a cópia local do repositório `principal` para corresponder à versão mais recente.
+Essa ação muda o repositório para a ramificação `homolog`, obtém os commits mais recentes e redefine a cópia local do repositório novo a ser implementado à versão mais recente.
 
 ### Criar um novo branch
 
