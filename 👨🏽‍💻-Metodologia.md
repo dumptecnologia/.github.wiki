@@ -42,7 +42,7 @@ A ideia central por trás do Fluxo de trabalho de ramificação de recursos é q
 
 Encapsular o desenvolvimento de recursos também permite aproveitar solicitações pull, que são uma maneira de iniciar discussões em torno de uma branch. Eles dão a outros desenvolvedores a oportunidade de aprovar um recurso antes que ele seja integrado ao projeto oficial. Ou, se você ficar preso no meio de um recurso, vai poder abrir uma solicitação de recebimento pedindo sugestões de seus colegas. O ponto é que as solicitações pull tornam muito fácil para a equipe comentar sobre o trabalho um do outro.
 
-#### Veja mais detalhes de como isso funciona na aba [🐙-Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)
+#### Veja mais detalhes de como isso funciona na aba [🐙-Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github#como-funciona)
 
 
 <br><br>
