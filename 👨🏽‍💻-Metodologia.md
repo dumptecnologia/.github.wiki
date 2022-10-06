@@ -36,13 +36,14 @@ Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-q
 <br><br>
 ## Trabalhando no repositório do projeto
 
-### Fluxo de trabalho de uma branch por tarefa usando Git
+### Fluxo de trabalho de ramificação de recursos usando Git
 
-A ideia central por trás do Fluxo de trabalho de ramificação de recursos é que todo desenvolvimento de recursos deve ocorrer em uma ramificação dedicada em vez de na ramificação `principal`. Esse encapsulamento facilita para vários desenvolvedores trabalharem em um recurso particular sem perturbar a base de código principal. Além disso, ele indica que a ramificação `principal` nunca deve conter código quebrado, o que é uma enorme vantagem para ambientes de integração contínua.
+A ideia central por trás do Fluxo de trabalho de ramificação de recursos é que todo desenvolvimento de recursos deve ocorrer em uma ramificação dedicada em vez de na ramificação `homolog`. Esse encapsulamento facilita para vários desenvolvedores trabalharem em um recurso particular sem perturbar a base de código principal. Além disso, ele indica que a ramificação `principal` nunca deve conter código quebrado.
 
 Encapsular o desenvolvimento de recursos também permite aproveitar solicitações pull, que são uma maneira de iniciar discussões em torno de um branch. Eles dão a outros desenvolvedores a oportunidade de aprovar um recurso antes que ele seja integrado ao projeto oficial. Ou, se você ficar preso no meio de um recurso, vai poder abrir uma solicitação de recebimento pedindo sugestões de seus colegas. O ponto é que as solicitações pull tornam muito fácil para a equipe comentar sobre o trabalho um do outro.
 
-O fluxo de trabalho da ramificação de recursos do Git é um fluxo de trabalho que pode ser aproveitado por outros fluxos de trabalho de alto nível do Git. Discutimos outros fluxos de trabalho do Git na [página de visão geral do fluxo de trabalho do Git](https://www.atlassian.com/br/git/tutorials/comparing-workflows). O fluxo de trabalho da ramificação de recursos do Git é focado no modelo de ramificação, o que significa que é uma estrutura orientadora para gerenciar e criar ramificações. Outros fluxos de trabalho são mais focados em repositórios. O fluxo de trabalho da ramificação de recursos do Git pode ser incorporado em outros fluxos de trabalho. Os fluxos de trabalho [Gitflow](https://www.atlassian.com/br/git/tutorials/comparing-workflows/gitflow-workflow) e o [Git Forking Workflows](https://www.atlassian.com/br/git/tutorials/comparing-workflows/forking-workflow) como de costume usam um fluxo de trabalho da ramificação de recursos do Git em relação a seus modelos de ramificação.
+#### Veja mais sobre esse assunto em [github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)
+
 
 ### Como funciona
 
