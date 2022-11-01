@@ -159,7 +159,7 @@ jobs:
 
 ```shell
 openssl genrsa -des3 -out rootCA.key 2048
-pass=Duvidei123!@#
+pass=badpass
 ```
 
 ### Gerando rootCA.pem
