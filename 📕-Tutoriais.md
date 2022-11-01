@@ -1,3 +1,22 @@
+## Indice
+
+- [Indice](#indice)
+- [Repositórios dentro de um repositório com push automático](#repositórios-dentro-de-um-repositório-com-push-automático)
+  - [Git Subtree](#git-subtree)
+  - [Vamos lá](#vamos-lá)
+- [DockerHub build and push](#dockerhub-build-and-push)
+  - [Gerando a Token](#gerando-a-token)
+  - [Cadastrando token no github](#cadastrando-token-no-github)
+  - [Criando workflow](#criando-workflow)
+- [Gerando Certificado SSL auto assinado](#gerando-certificado-ssl-auto-assinado)
+  - [Gerando rootCA.key](#gerando-rootcakey)
+  - [Gerando rootCA.pem](#gerando-rootcapem)
+  - [Gerando server.csr.cnf](#gerando-servercsrcnf)
+  - [Gerando arquivo V3.ext](#gerando-arquivo-v3ext)
+  - [Crie a chave do certificado](#crie-a-chave-do-certificado)
+  - [Crie o certificado](#crie-o-certificado)
+- [Referências](#referências)
+
 ## Repositórios dentro de um repositório com push automático
 
 Guia rápido para aplicar o conceito de sub pastas como repositório e sincronizando automaticamente. 
@@ -59,23 +78,31 @@ jobs:
           force: true
 ```
 
-### DockerHub build and push
+## DockerHub build and push
 
-* Necessário gerar uma key na conta utilizada para hospedar as imagens
-  * Vá até o menu:
-    * Account Settings 
-    * Security
-    * Na tela aparecerá 
-      * Access Tokens
-        * Clique em New Access Token
-        * Coloque uma descrição e informe a permissão de leitura, escrita e deleção.
-* Com o token em mãos vá até o github
-  * No repositório que você quer automatizar o build/push
-    * Precisamos criar as variáveis de ambiente
-      * DOCKER_USERNAME => username do DockerHub
-      * DOCKER_PASSWORD => token 
-* Crie o arquivo YML abaixo na pasta .github/workflows
-  * Agora quando subirmos uma tag branch o deploy e push vai começar automaticamente
+### Gerando a Token
+
+- Necessário gerar uma key na conta utilizada para hospedar as imagens
+  - Vá até o menu:
+    - Account Settings 
+    - Security
+    - Na tela aparecerá 
+      - Access Tokens
+        - Clique em New Access Token
+        - Coloque uma descrição e informe a permissão de leitura, escrita e deleção.
+
+### Cadastrando token no github
+
+- Com o token em mãos vá até o github
+  - No repositório que você quer automatizar o build/push
+    - Precisamos criar as variáveis de ambiente
+      - DOCKER_USERNAME => username do DockerHub
+      - DOCKER_PASSWORD => token
+
+### Criando workflow
+
+- Crie o arquivo YML abaixo na pasta .github/workflows
+  - Agora quando subirmos uma tag branch o deploy e push vai começar automaticamente
 
 ```yml
 name: Publish Docker image
@@ -126,8 +153,87 @@ jobs:
 
 ```
 
-### Referências
+## Gerando Certificado SSL auto assinado
+
+### Gerando rootCA.key
+
+```shell
+openssl genrsa -des3 -out rootCA.key 2048
+pass=Duvidei123!@#
+```
+
+### Gerando rootCA.pem
+
+- Use o comando abaixo e preencha os campos
+  - Country Name (2 letter code) [AU]
+  - State or Province Name (full name) [Some-State]:
+  - Locality Name (eg, city) []:
+  - Organization Name (eg, company) [Internet Widgits Pty Ltd]:
+  - Organizational Unit Name (eg, section) []:
+  - Common Name (e.g. server FQDN or YOUR name) []:
+  - Email Address []:
+
+```shell
+openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 3650 -out rootCA.pem
+```
+
+### Gerando server.csr.cnf
+
+Crie o arquivo abaixo, preenchendo os campos de acordo com a necessidade
+
+```shell
+[req]
+default_bits = 2048
+prompt = no
+default_md = sha256
+distinguished_name = dn
+
+[dn]
+C=BR
+ST=RS
+L=RS
+O=Dump tech
+OU=Technology
+emailAddress=admin@dump.com
+CN = localhost
+```
+
+### Gerando arquivo V3.ext
+
+Crie o arquivo abaixo, preenchendo os campos de acordo com a necessidade
+
+```shell
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+subjectAltName = @alt_names
+[alt_names]
+DNS.1 = myexample.com
+DNS.2=sub.myexample.com
+DNS.3=myexample1.com
+DNS.4=localhost
+```
+
+### Crie a chave do certificado
+
+O comando abaixo utiliza o arquivo server.csf.cnf para gerar a key
+
+```shell
+openssl req -new -sha256 -nodes -out server.csr -newkey rsa:2048 -keyout server.key -config server.csr.cnf
+```
+
+### Crie o certificado
+
+O comando abaixo utiliza o arquivo v3.ext para gerar o certificado
+
+```shell
+openssl x509 -req -in server.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out server.crt -days 500 -sha256 -extfile v3.ext
+```
+
+## Referências
+
  - [NxtLvLSoftware/git-subtree-action](https://github.com/NxtLvLSoftware/git-subtree-action)
  - [Git Subtree Basics](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
  - [Publishing Docker images](https://docs.github.com/en/actions/publishing-packages/publishing-docker-images)
+ - [Create Trusted Self-Signed SSL Certificates](https://betterprogramming.pub/trusted-self-signed-certificate-and-local-domains-for-testing-7c6e6e3f9548)
 
