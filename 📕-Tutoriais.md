@@ -59,7 +59,75 @@ jobs:
           force: true
 ```
 
+### DockerHub build and push
+
+* Necessário gerar uma key na conta utilizada para hospedar as imagens
+  * Vá até o menu:
+    * Account Settings 
+    * Security
+    * Na tela aparecerá 
+      * Access Tokens
+        * Clique em New Access Token
+        * Coloque uma descrição e informe a permissão de leitura, escrita e deleção.
+* Com o token em mãos vá até o github
+  * No repositório que você quer automatizar o build/push
+    * Precisamos criar as variáveis de ambiente
+      * DOCKER_USERNAME => username do DockerHub
+      * DOCKER_PASSWORD => token 
+* Crie o arquivo YML abaixo na pasta .github/workflows
+  * Agora quando subirmos uma tag branch o deploy e push vai começar automaticamente
+
+```yml
+name: Publish Docker image
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+jobs:
+  push_to_registry:
+    name: Push Docker image to Docker Hub
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+
+      - name: Check out the repo
+        uses: actions/checkout@v3
+
+      - name: Set env
+        run: echo "RELEASE_VERSION=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
+      
+      - name: Log in to Docker Hub
+        uses: docker/login-action@f054a8b539a109f9f41c372932f1ae047eff08c9
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
+      
+      - name: Extract metadata (tags, labels) for Docker
+        id: meta
+        uses: docker/metadata-action@98669ae865ea3cffbcbaa878cf57c20bbf1c6c38
+        with:
+          images: dumptec/php-fpm
+      
+      - name: Build and push Docker image | BASE
+        uses: docker/build-push-action@v3
+        env:
+          TAG: ${{ steps.meta.outputs.tags }}
+        with:
+          context: ./Dockerfiles/base/
+          push: true
+          tags: |
+            ${{ secrets.DOCKER_USERNAME }}/php-fpm:base-${{ env.RELEASE_VERSION }}
+            ${{ secrets.DOCKER_USERNAME }}/php-fpm:base-latest
+          labels: ${{ steps.meta.outputs.labels }}
+
+```
+
 ### Referências
  - [NxtLvLSoftware/git-subtree-action](https://github.com/NxtLvLSoftware/git-subtree-action)
  - [Git Subtree Basics](https://gist.github.com/SKempin/b7857a6ff6bddb05717cc17a44091202)
+ - [Publishing Docker images](https://docs.github.com/en/actions/publishing-packages/publishing-docker-images)
 
