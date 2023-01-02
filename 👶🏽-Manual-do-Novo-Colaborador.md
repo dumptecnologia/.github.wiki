@@ -7,7 +7,7 @@ Seja bem-vindo!
 
 A Dump Tecnologia é uma empresa que se dedica a proporcionar soluções inteligentes e de qualidade aos nossos clientes. Valorizamos a qualidade, transparência, confiabilidade, respeito e responsabilidade em tudo o que fazemos. Acreditamos no potencial de cada um dos nossos colaboradores e trabalhamos juntos para alcançar o sucesso.
 
-Para se orientar em sua jornada conosco, recomendamos que comece consultando a nossa seção de "[Missão, Visão e Valores](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)" para entender os pilares da nossa empresa. Em seguida, sugerimos que dê uma olhada no nossa "[Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)", que apresenta os principais padrões, ferramentas e processos de trabalho da Dump.
+Para se orientar em sua jornada conosco, recomendamos que comece consultando a nossa seção de "[Missão, Visão e Valores](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)" para entender os pilares da nossa empresa. Em seguida, sugerimos que dê uma olhada na nossa "[Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)", que apresenta os principais padrões, ferramentas e processos de trabalho da Dump.
 
 Esta wiki é utilizada como padrão dentro da empresa e em todos os nossos projetos. Aqui você pode encontrar informações importantes e atualizadas sobre o andamento dos projetos, além de ser um ótimo lugar para consultar procedimentos e orientações.
 
