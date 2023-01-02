@@ -18,16 +18,11 @@
 - [Fluxo de trabalho e dia a dia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#fluxo-de-trabalho-e-dia-a-dia)
 - [Repositórios dos Projetos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#reposit%C3%B3rios-dos-projetos)
 
-### [📋 Padrões de Commits](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
+### [🏷 GitFlow](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow)
 
-
-### [📋 Convenção de Projeto](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
-
-
-### [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)
-
-
-### [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%B7-Jira)
+### [🔧 Ferramentas](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%A7-Ferramentas)
+- [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%A7-Ferramentas#github)
+- [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%A7-Ferramentas#jira)
 
 
 ### [📕 Tutoriais](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais)
