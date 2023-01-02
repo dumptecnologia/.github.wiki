@@ -7,6 +7,14 @@ A [padronização de processos](https://blog-pt.checklistfacil.com/padronizacao-
 Além disso, ao longo desta sessão, você encontrará hiperlinks que o direcionarão para conteúdos complementares e artigos relacionados. É importante lembrar que esses conteúdos são fundamentais para o entendimento completo do assunto abordado. Como exemplo, linkamos na introdução desta sessão, um artigo sobre gestão de processos. Portanto, é recomendável a leitura desses materiais para um entendimento ainda mais profundo.
 
 <br><br>
+## Comunicação
+Hoje na Dump, utilizamos o WhatsApp como ferramenta de comunicação padrão para os projetos. Através de grupos específicos, mantemos o contato e a troca de informações em tempo real, o que nos permite ser mais ágeis e eficientes.
+
+No entanto, estamos em processo de migração para o Discord, uma plataforma mais robusta e completa para comunicação em equipe. Nela, teremos canais exclusivos para cada projeto, além de ferramentas de voz e vídeo que facilitam a interação entre os colaboradores.
+
+Independentemente da ferramenta utilizada, é importante que todos os colaboradores participem ativamente desses grupos e mantenham uma comunicação clara e objetiva. Isso ajuda a garantir que todos estejam alinhados e possam trabalhar de maneira mais eficiente.
+
+<br><br>
 ## Fluxo de trabalho e dia a dia
 
 Usamos uma variação do [Scrum ](https://www.youtube.com/watch?v=3aCww_1RnL0) para planejamento, organização e execução das tarefas. Nosso ciclo de desenvolvimento tem duração de uma semana, começando sempre após uma [Sprint Planning](https://www.ieepeducacao.com.br/sprint-planning/) onde organizamos e delegamos issues para cada colaborador. Planning essa que geralmente ocorre as segundas-feiras, dessa maneira conseguimos ter uma visão e planejamento do que é esperado ser entregue nos próximos sete dias. 
