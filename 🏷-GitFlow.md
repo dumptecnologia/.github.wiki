@@ -1,10 +1,5 @@
 ## Introdução
-
-De acordo com a documentação do [**Conventional Commits**](https://www.conventionalcommits.org/pt-br/v1.0.0/), Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define  um conjunto de regras para criar um histórico de commit explícito, o que facilita a criação de ferramentas automatizadas.
-
-Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho de código que foi commitado.
-
-Essa identificação ocorre por meio de uma palavra e emoji que identifica se aquele commit realizado se trata de uma alteração de código, atualização de pacotes, documentação, alteração de visual, teste...
+...
 
 ### Git
 ...
@@ -27,6 +22,14 @@ Essa identificação ocorre por meio de uma palavra e emoji que identifica se aq
 
 --------------
 old text
+
+## Introdução
+
+De acordo com a documentação do [**Conventional Commits**](https://www.conventionalcommits.org/pt-br/v1.0.0/), Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define  um conjunto de regras para criar um histórico de commit explícito, o que facilita a criação de ferramentas automatizadas.
+
+Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho de código que foi commitado.
+
+Essa identificação ocorre por meio de uma palavra e emoji que identifica se aquele commit realizado se trata de uma alteração de código, atualização de pacotes, documentação, alteração de visual, teste...
 
 ## 🦄 Tipo e Descrição
 
