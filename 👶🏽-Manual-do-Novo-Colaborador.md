@@ -5,39 +5,18 @@ A nossa parceria está começando e temos certeza que o sucesso será garantido,
 é uma honra recebê-lo em nossa equipe. Que possamos acrescentar a sua vida profissional e que você venha somar a nossa empresa. 
 Seja bem-vindo!
 
-# Conceitos
+A Dump Tecnologia é uma empresa que se dedica a proporcionar soluções inteligentes e de qualidade aos nossos clientes. Valorizamos a qualidade, transparência, confiabilidade, respeito e responsabilidade em tudo o que fazemos. Acreditamos no potencial de cada um dos nossos colaboradores e trabalhamos juntos para alcançar o sucesso.
 
-## Missão
+Para se orientar em sua jornada conosco, recomendamos que comece consultando a nossa seção de "[Missão, Visão e Valores](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)" para entender os pilares da nossa empresa. Em seguida, sugerimos que dê uma olhada no nossa "[Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)", que apresenta os principais padrões, ferramentas e processos de trabalho da Dump.
 
-Prover soluções inteligentes e de qualidade em nossos projetos, impactando positivamente os resultados dos nossos clientes, colaboradores e parceiros, preparando-os para as aventuras do futuro, com total compromisso e inovação.
+Esta wiki é utilizada como padrão dentro da empresa e em todos os nossos projetos. Aqui você pode encontrar informações importantes e atualizadas sobre o andamento dos projetos, além de ser um ótimo lugar para consultar procedimentos e orientações.
 
-## Visão
+Lembre-se de sempre consultar os "[Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%91-Termos-de-Uso)" desta wiki antes de copiar, estudar ou utilizar o conteúdo como base para outros projetos, públicos ou privados. É importante respeitar os direitos autorais e dar os devidos créditos sempre que utilizar informações de terceiros.
 
-Ser uma empresa com objetivos sólidos, lucrativa com pensamento inovador, que proporcione qualidade de vida aos colaboradores, e resultados positivos para os clientes.
+Esperamos que esta seção de "Manual do Novo Colaborador" o ajude a se orientar e a se sentir confortável em sua jornada conosco. Qualquer dúvida, não hesite em entrar em contato conosco.
 
-## Valores
+Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 
-A Dump tem como base dos seus valores, quatro pilares, que são a transparência, confiabilidade, respeito e responsabilidade, acreditamos no potencial de cada colaborador.
-
-## Pilares
-
-### Transparência
-
-Focamos em manter nossos clientes por dentro de tudo que acontece com os projetos. Acreditamos que a transparência precisa fazer parte de qualquer entidade.
-
-### Confiabilidade
-
-A confiança é um dos mais importantes pilares da Dump, isso torna as relações entre nossos parceiros sólida.
-
-### Respeito
-
-Todas as relações precisam de respeito, acreditamos que isso nos une e nos aproxima do que almejamos. O pilar do respeito é essencial, trazendo um ambiente saudável e pacifico.
-
-### Responsabilidade
-
-É a chave para tudo que deu certo até hoje, do nosso ponto de vista, ser responsável faz parte do core da Dump.
-
-# Metodologia
 
 # Guias para leitura
 
