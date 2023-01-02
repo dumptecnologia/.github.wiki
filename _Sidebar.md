@@ -4,7 +4,7 @@
 
 
 ### [🟧 Sobre](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)
-- [Quem somos?(https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#ol%C3%A1)
+- [Quem somos?](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#ol%C3%A1)
 - [MVV](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#mvv)
 - [Pilares](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#pilares)
 
