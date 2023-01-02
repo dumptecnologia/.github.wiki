@@ -1,3 +1,3 @@
-# Paga Nois!
+Esse site e todo o seu conteúdo, incluindo textos, imagens e outros materiais, estão disponíveis para uso, desde que os devidos créditos sejam dados. Você é livre para copiar, estudar e utilizar o conteúdo desta wiki como base para outros projetos, sejam eles públicos ou privados.
 
-## Duvidei
+No entanto, pedimos que respeite os direitos autorais de todo o conteúdo disponível nesta wiki e que não faça uso indevido do mesmo. Ao utilizar o conteúdo desta wiki, você concorda em cumprir com esses termos de uso.
