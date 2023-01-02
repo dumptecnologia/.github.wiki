@@ -2,7 +2,7 @@
 
 Aqui, você encontrará informações importantes sobre a nossa empresa, incluindo guias e referências sobre a nossa metodologia de trabalho, as ferramentas e plataformas que utilizamos e os procedimentos e políticas da empresa.
 
-Essa wiki é um recurso valioso para todos os colaboradores e está sempre em constante atualização. Se você tiver alguma informação ou recurso para adicionar, não hesite em enviar sua contribuição 🧡.
+Essa wiki é um recurso valioso para todos os colaboradores e está sempre em constante atualização. Se você tiver alguma informação ou recurso para adicionar, não hesite em enviar sua contribuição.
 
 Nosso objetivo é garantir que todos os colaboradores tenham acesso às informações de que precisam para trabalhar de maneira eficiente e eficaz. A qualidade é a nossa prioridade, e esperamos que essa wiki ajude a reforçar esse compromisso.
 
@@ -14,7 +14,7 @@ Obrigado por visitar a nossa wiki e por fazer parte da Dump!
 
 <br>
 
-## Time
+## Time 🧡
 
 |                                                                                                                     |                          |                             |                            |
 |---------------------------------------------------------------------------------------------------------------------|--------------------------|:----------------------------|----------------------------|
