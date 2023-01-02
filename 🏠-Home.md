@@ -1,9 +1,13 @@
 ## Bem-vindo a [Wiki](https://pt.wikipedia.org/wiki/Wiki#:~:text=Um%20wiki%20(%5B%CB%88wiki%5D),um%20editor%20de%20texto%20enriquecido.) da [Dump](https://dump.tec.br).
 
-Essa wiki visa documentar, organizar e ser o ponto de verdade sobre as metodologias e praticas aplicadas na empresa, um
-manual para ser sempre consultado.
+Aqui, você encontrará informações importantes sobre a nossa empresa, incluindo a nossa missão, visão, valores e pilares. Além disso, você encontrará guias e referências sobre a nossa metodologia de trabalho, as ferramentas e plataformas que utilizamos e os procedimentos e políticas da empresa.
 
-Fique a vontade para enviar suas contribuições 🧡
+Essa wiki é um recurso valioso para todos os colaboradores da Dump Tecnologia e está sempre em constante atualização. Se você tiver alguma informação ou recurso para adicionar, não hesite em enviar sua contribuição 🧡.
+
+Nosso objetivo é garantir que todos os colaboradores da Dump Tecnologia tenham acesso às informações de que precisam para trabalhar de maneira eficiente e eficaz. A qualidade é a nossa prioridade, e esperamos que essa wiki ajude a reforçar esse compromisso.
+
+Obrigado por visitar a nossa wiki e por fazer parte da Dump Tecnologia!
+
 <br><br>
 
 > _**A qualidade da DUMP é a minha chatice.** <br> — Medeiros, Douglas 2022_
