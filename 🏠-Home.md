@@ -10,7 +10,7 @@ Obrigado por visitar a nossa wiki e por fazer parte da Dump!
 
 <br>
 
-> _**A qualidade da DUMP é a minha chatice.** <br> — Medeiros, Douglas 2022_
+> _**A qualidade da Dump é a minha chatice.** <br> — Medeiros, Douglas 2022_
 <br>
 
 ## Time 🧡
