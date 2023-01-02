@@ -7,10 +7,10 @@ Essa wiki é um recurso valioso para todos os colaboradores e está sempre em co
 Nosso objetivo é garantir que todos os colaboradores tenham acesso às informações de que precisam para trabalhar de maneira eficiente e eficaz. A qualidade é a nossa prioridade, e esperamos que essa wiki ajude a reforçar esse compromisso.
 
 Obrigado por visitar a nossa wiki e por fazer parte da Dump!
+
 <br>
 
 > _**A qualidade da DUMP é a minha chatice.** <br> — Medeiros, Douglas 2022_
-
 <br>
 
 ## Time 🧡
