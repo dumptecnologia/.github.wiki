@@ -1,3 +1,5 @@
+# 🏠
+
 ## Bem-vindo à [Wiki](https://pt.wikipedia.org/wiki/Wiki#:~:text=Um%20wiki%20(%5B%CB%88wiki%5D),um%20editor%20de%20texto%20enriquecido.) da [Dump Tecnologia!](https://dump.tec.br)
 
 Aqui, você encontrará informações importantes sobre a nossa empresa, incluindo guias e referências sobre a nossa metodologia de trabalho, as ferramentas e plataformas que utilizamos e os procedimentos e políticas da empresa.
