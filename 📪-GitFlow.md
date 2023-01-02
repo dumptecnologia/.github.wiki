@@ -6,6 +6,17 @@ Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada qu
 
 Essa identificação ocorre por meio de uma palavra e emoji que identifica se aquele commit realizado se trata de uma alteração de código, atualização de pacotes, documentação, alteração de visual, teste...
 
+### Git
+
+### Branch's
+
+### Convenção de Projeto
+#### Padrões de Projeto
+#### Padrões de Commits
+#### Padrões de Pull Request
+
+... old
+
 ## 🦄 Tipo e Descrição
 
 O commit semântico possui os elementos estruturais abaixo (tipos), que informam a intenção do seu commit ao utilizador(a) de seu código.
