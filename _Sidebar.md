@@ -13,7 +13,10 @@
 
 
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
-
+- [Padronização de Processos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#introdu%C3%A7%C3%A3o)
+- [Comunicação](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#comunica%C3%A7%C3%A3o)
+- [Fluxo de trabalho e dia a dia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#fluxo-de-trabalho-e-dia-a-dia)
+- [Repositórios dos Projetos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#reposit%C3%B3rios-dos-projetos)
 
 ### [📋 Padrões de Commits](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
 
