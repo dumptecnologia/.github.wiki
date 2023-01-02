@@ -1,5 +1,3 @@
-# [![Dump Tecnologia](https://avatars.githubusercontent.com/u/60274104?s=25&v=4)](https://github.com/dumptecnologia)
-
 ## Olá!
 
 Nós somos uma empresa que se preocupa em fornecer soluções de qualidade e inovadoras para nossos clientes, colaboradores e parceiros. Nosso objetivo é ajudá-los a enfrentar os desafios do futuro com compromisso e criatividade. Além disso, queremos ser uma empresa sustentável e inovadora que ofereça qualidade de vida aos nossos colaboradores e resultados positivos aos nossos clientes.
