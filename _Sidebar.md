@@ -1,5 +1,14 @@
 ### [🏠 Home](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home)
+- [Bem-vindo](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home#bem-vindo-%C3%A0-wiki-da-dump-tecnologia)
+- [Time](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home#time-)
+
+
 ### [🟧 Sobre](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)
+- [Quem somos?(https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#ol%C3%A1)
+- [MVV](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#mvv)
+- [Pilares](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre#pilares)
+
+
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
 ### [👶🏽 Manual do Novo Colaborador](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-novo-colaborador)
 ### [📋 Padrões de Commits](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%8B-Padr%C3%B5es-de-Commits)
