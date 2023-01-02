@@ -1,5 +1,3 @@
-## Quem é a Dump?
-
 Nós somos uma empresa que se preocupa em fornecer soluções de qualidade e inovadoras para nossos clientes, colaboradores e parceiros. Nosso objetivo é ajudá-los a enfrentar os desafios do futuro com compromisso e criatividade. Além disso, queremos ser uma empresa sustentável e inovadora que ofereça qualidade de vida aos nossos colaboradores e resultados positivos aos nossos clientes.
 
 Acreditamos que os valores da Dump são o que nos guiam no caminho do sucesso. Valorizamos a qualidade, a transparência, a confiabilidade, o respeito e a responsabilidade como pilares fundamentais para qualquer entidade. Além disso, reconhecemos o potencial de cada um dos nossos colaboradores e trabalhamos juntos para encontrar soluções criativas e eficientes.
