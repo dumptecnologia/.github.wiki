@@ -1,5 +1,5 @@
 ### [🏠 Home](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home)
-- [Bem-vindo](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home#bem-vindo-%C3%A0-wiki-da-dump-tecnologia)
+- [Bem-vindo à Wiki](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home#bem-vindo-%C3%A0-wiki-da-dump-tecnologia)
 - [Time](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%A0-Home#time-)
 
 
