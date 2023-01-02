@@ -26,7 +26,8 @@
 
 
 ### [📕 Tutoriais](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais)
-
+- [Repositórios dentro de um repositório com push automático](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais#reposit%C3%B3rios-dentro-de-um-reposit%C3%B3rio-com-push-autom%C3%A1tico)
+- [Gerando Certificado SSL auto assinado](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais#gerando-certificado-ssl-auto-assinado)
 
 ### [📑 Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%91-Termos-de-Uso)
 
