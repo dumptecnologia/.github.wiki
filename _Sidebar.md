@@ -16,4 +16,4 @@
 ### [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%90%99-Github)
 ### [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%B7-Jira)
 ### [📕 Tutoriais](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%95-Tutoriais)
-### [📜 Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%9C-Termos-de-uso)
+### [📑 Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%91-Termos-de-Uso)
