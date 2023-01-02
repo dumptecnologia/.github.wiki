@@ -4,7 +4,7 @@
 - [Repositórios dentro de um repositório com push automático](#repositórios-dentro-de-um-repositório-com-push-automático)
   - [Git Subtree](#git-subtree)
   - [Vamos lá](#vamos-lá)
-- [DockerHub build and push](#dockerhub-build-and-push)
+  - [DockerHub build and push](#dockerhub-build-and-push)
   - [Gerando a Token](#gerando-a-token)
   - [Cadastrando token no github](#cadastrando-token-no-github)
   - [Criando workflow](#criando-workflow)
