@@ -1,13 +1,10 @@
-# 👨🏽‍💻
 > #### Essa pagina visa organizar e estruturar a metodologia de trabalho da Dump, a fim de documentar os padrões dos projetos e processos do dia a dia.
 
 ## Introdução
 
-A [padronização de processos](https://blog-pt.checklistfacil.com/padronizacao-de-processos/) é um processo com uma função importantíssima para a Dump. Ela tem como objetivo normatizar e organizar fluxos de trabalho a fim de aumentar a produtividade e melhorar a interação entre projetos.
+A [padronização de processos](https://blog-pt.checklistfacil.com/padronizacao-de-processos/) é um processo crucial para a Dump. É por meio dela que conseguimos organizar e normatizar nossos fluxos de trabalho, aumentando assim a produtividade e melhorando a interação entre projetos. Sem um padrão definido, as equipes podem acabar trabalhando de formas distintas, o que pode levar a projetos confusos e dificuldades na troca e manutenção deles.
 
-Isso se dá porque, quando não há um padrão, a tendência é que as equipes atuem de formas distintas, sem uma organização aparente. Desta forma, com o tempo, projetos comecem a ficar confusos, a troca de projetos e manutenção também são afetados pois acabamos levando mais tempo para localizar e intender certos fluxos. 
-
-Conforme você avançar por essa wiki, verá em vários momentos hiperlinks que vão apontar para leitura adicional do conteúdo falado, ou artigos relacionados. É importante ter em mente que esses conteúdos são complementares a essa documentação, logo, a leitura deles se torna imprescindível para entendimento completo do que esta sendo abordado. Um exemplo claro é o começo dessa introdução, que no caso contem um artigo sobre gestão de processos, texto do qual este foi baseado. 
+Além disso, ao longo desta sessão, você encontrará hiperlinks que o direcionarão para conteúdos complementares e artigos relacionados. É importante lembrar que esses conteúdos são fundamentais para o entendimento completo do assunto abordado. Como exemplo, linkamos na introdução desta sessão, um artigo sobre gestão de processos. Portanto, é recomendável a leitura desses materiais para um entendimento ainda mais profundo.
 
 <br><br>
 ## Fluxo de trabalho e dia a dia
