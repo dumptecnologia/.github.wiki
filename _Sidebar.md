@@ -10,7 +10,7 @@
 
 
 ### [👶🏽 Manual do Novo Colaborador](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-novo-colaborador)
-
+- [Terminologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-Novo-Colaborador#terminologia)
 
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
 - [Padronização de Processos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#introdu%C3%A7%C3%A3o)
