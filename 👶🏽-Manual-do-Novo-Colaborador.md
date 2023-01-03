@@ -66,7 +66,7 @@ produtiva.
 
 <br><br>
 
-## Guias e Referência
+## Guias e Referência de Estudos
 
 ### Livros
 
