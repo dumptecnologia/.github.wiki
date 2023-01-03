@@ -18,7 +18,7 @@ Esperamos que esta seção de "Manual do Novo Colaborador" o ajude a se orientar
 Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 
 ## Terminologia
-A normalização de terminologia é o processo de padronizar os termos e palavras usados em um projeto ou empresa, para garantir que todos estejam falando a mesma linguagem e entendendo uns aos outros de maneira consistente e eficaz, evitando confusões ou mal-entendidos.
+A [normalização de terminologia](https://gathercontent.com/blog/the-importance-of-defining-terms-on-every-project-and-how-to-agree-them) é o processo de padronizar os termos e palavras usados em um projeto ou empresa, para garantir que todos estejam falando a mesma linguagem e entendendo uns aos outros de maneira consistente e eficaz, evitando confusões ou mal-entendidos.
 
 ## Guias para leitura
 
