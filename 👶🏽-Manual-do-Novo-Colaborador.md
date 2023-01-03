@@ -37,7 +37,7 @@ Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reuni�
 
 | Nome  | Definição                                                                                                                                                                                                                                 | Contexto |
 |-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| Issue | Referece ao item de trabalho que é atribuído a um colaborador para ser realizado. Ele pode ser um problema a ser solucionado, uma tarefa a ser concluída ou uma nova funcionalidade a ser desenvolvida. O que pode ser designado à atuar. | Global   |
+| Issue | Refere-se ao item de trabalho que é atribuído a um colaborador para ser realizado. Ele pode ser um problema a ser solucionado, uma tarefa a ser concluída ou uma nova funcionalidade a ser desenvolvida. O que pode ser designado à atuar. | Global   |
 
 <br><br>
 
@@ -47,7 +47,7 @@ Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reuni�
 
 #### Desenvolvimento de software
 
-> Os livros dessa categoria são importantes, mas indifere de uma linguagem de programação.
+> Os livros dessa categoria são importantes, mas indefere de uma linguagem de programação.
 
 [Código limpo: Habilidades práticas do Agile Software](https://www.amazon.com.br/C%C3%B3digo-limpo-Robert-C-Martin/dp/8576082675/ref=pd_bxgy_img_sccl_1/140-5451622-5638162?pd_rd_w=KQLIe&content-id=amzn1.sym.57f5b0c5-8f2e-45a4-8595-2eb0fcbe85cd&pf_rd_p=57f5b0c5-8f2e-45a4-8595-2eb0fcbe85cd&pf_rd_r=EBHPN5NV6FHQPNN4VXG2&pd_rd_wg=FTuWF&pd_rd_r=67f92a3d-a191-4da7-83e6-4e8ca41445a0&pd_rd_i=8576082675&psc=1)
 
@@ -58,4 +58,4 @@ Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reuni�
 [TDD na pratica](https://www.amazon.com.br/Tdd-Test-Driven-Development-Pratica/dp/853990327X/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=33RYODWNJ4EMY&keywords=tdd&qid=1653299859&s=books&sprefix=tdd%2Cstripbooks%2C232&sr=1-2)
 
 [Refatoração](https://www.amazon.com.br/Refatora%C3%A7%C3%A3o-Aperfei%C3%A7oando-Design-C%C3%B3digos-Existentes/dp/8575227246)
- 
+  
