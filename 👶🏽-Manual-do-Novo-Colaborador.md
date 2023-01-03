@@ -20,6 +20,11 @@ Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 ## Terminologia
 A [normalização de terminologia](https://gathercontent.com/blog/the-importance-of-defining-terms-on-every-project-and-how-to-agree-them) é o processo de padronizar os termos e palavras usados em um projeto ou empresa, para garantir que todos estejam falando a mesma linguagem e entendendo uns aos outros de maneira consistente e eficaz, evitando confusões ou mal-entendidos.
 
+| Nome  | Definição                                                                      |
+|-------|--------------------------------------------------------------------------------|
+| Issue | Referece ao item de trabalho do colaborador, o que pode ser designado à atuar. |
+
+
 ## Guias para leitura
 
 ### Livros
