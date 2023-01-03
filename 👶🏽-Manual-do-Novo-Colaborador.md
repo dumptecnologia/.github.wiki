@@ -1,32 +1,18 @@
 ## Bem-vindo a Dump!
 
-Queremos te proporcionar as boas-vindas e dizer que estamos honrados em tê-lo na nossa equipe. Que seja muito proveitoso
-para todos nós!
-A nossa parceria está começando e temos certeza que o sucesso será garantido, é uma honra recebê-lo em nossa equipe. Que
-possamos acrescentar a sua vida profissional e que você venha somar a nossa empresa!
+Queremos te proporcionar as boas-vindas e dizer que estamos honrados em tê-lo na nossa equipe. Que seja muito proveitoso para todos nós!
+A nossa parceria está começando e temos certeza que o sucesso será garantido, é uma honra recebê-lo em nossa equipe. Que possamos acrescentar a sua vida profissional e que você venha somar a nossa empresa!
 Seja bem-vindo!
 
-A Dump Tecnologia é uma empresa que se dedica a proporcionar soluções inteligentes e de qualidade aos nossos clientes.
-Valorizamos a qualidade, transparência, confiabilidade, respeito e responsabilidade em tudo o que fazemos. Acreditamos
-no potencial de cada um dos nossos colaboradores e trabalhamos juntos para alcançar o sucesso.
+A Dump Tecnologia é uma empresa que se dedica a proporcionar soluções inteligentes e de qualidade aos nossos clientes. Valorizamos a qualidade, transparência, confiabilidade, respeito e responsabilidade em tudo o que fazemos. Acreditamos no potencial de cada um dos nossos colaboradores e trabalhamos juntos para alcançar o sucesso.
 
-Para se orientar em sua jornada conosco, recomendamos que comece consultando a nossa seção
-de "[Missão, Visão e Valores](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)" para entender os
-pilares da nossa empresa. Em seguida, sugerimos que dê uma olhada na
-nossa "[Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)",
-que apresenta os principais padrões, ferramentas e processos de trabalho da Dump.
+Para se orientar em sua jornada conosco, recomendamos que comece consultando a nossa seção de "[Missão, Visão e Valores](https://github.com/dumptecnologia/.github/wiki/%F0%9F%9F%A7-Sobre)" para entender os pilares da nossa empresa. Em seguida, sugerimos que dê uma olhada na nossa "[Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)", que apresenta os principais padrões, ferramentas e processos de trabalho da Dump.
 
-Esta wiki é utilizada como padrão na empresa e em todos os nossos projetos. Aqui você pode encontrar informações
-importantes e atualizadas sobre o andamento dos projetos, além de ser um ótimo lugar para consultar procedimentos e
-orientações.
+Esta wiki é utilizada como padrão na empresa e em todos os nossos projetos. Aqui você pode encontrar informações importantes e atualizadas sobre o andamento dos projetos, além de ser um ótimo lugar para consultar procedimentos e orientações.
 
-Lembre-se de sempre consultar
-os "[Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%91-Termos-de-Uso)" desta wiki antes de
-copiar, estudar ou utilizar o conteúdo como base para outros projetos, públicos ou privados. É importante respeitar os
-direitos autorais e dar os devidos créditos sempre que utilizar informações de terceiros.
+Lembre-se de sempre consultar os "[Termos de Uso](https://github.com/dumptecnologia/.github/wiki/%F0%9F%93%91-Termos-de-Uso)" desta wiki antes de copiar, estudar ou utilizar o conteúdo como base para outros projetos, públicos ou privados. É importante respeitar os direitos autorais e dar os devidos créditos sempre que utilizar informações de terceiros.
 
-Esperamos que esta seção de "Manual do Novo Colaborador" o ajude a se orientar e a se sentir confortável em sua jornada
-conosco. Qualquer dúvida, não hesite em entrar em contato conosco.
+Esperamos que esta seção de "Manual do Novo Colaborador" o ajude a se orientar e a se sentir confortável em sua jornada conosco. Qualquer dúvida, não hesite em entrar em contato conosco.
 
 Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 
@@ -34,31 +20,20 @@ Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 
 ## Comunicação
 
-Hoje na Dump, utilizamos o WhatsApp como ferramenta de comunicação padrão para os projetos. Através de grupos
-específicos, mantemos o contato e a troca de informações em tempo real, o que nos permite ser mais ágeis e eficientes.
+Hoje na Dump, utilizamos o WhatsApp como ferramenta de comunicação padrão para os projetos. Através de grupos específicos, mantemos o contato e a troca de informações em tempo real, o que nos permite ser mais ágeis e eficientes.
 
-No entanto, estamos em processo de migração para o Discord, uma plataforma mais robusta e completa para comunicação em
-equipe. Nela, teremos canais exclusivos para cada projeto, além de ferramentas de voz e vídeo que facilitam a interação
-entre os colaboradores.
+No entanto, estamos em processo de migração para o Discord, uma plataforma mais robusta e completa para comunicação em equipe. Nela, teremos canais exclusivos para cada projeto, além de ferramentas de voz e vídeo que facilitam a interação entre os colaboradores.
 
-Independentemente da ferramenta utilizada, é importante que todos os colaboradores participem ativamente desses grupos e
-mantenham uma comunicação clara e objetiva como "[no-hello](https://nohello.net/pt-br/)" sugere. Isso ajuda a garantir que todos estejam alinhados e possam trabalhar de
-maneira mais eficiente.
+Independentemente da ferramenta utilizada, é importante que todos os colaboradores participem ativamente desses grupos e mantenham uma comunicação clara e objetiva como "[no-hello](https://nohello.net/pt-br/)" sugere. Isso ajuda a garantir que todos estejam alinhados e possam trabalhar de maneira mais eficiente.
 
 <br><br>
 
 ## Terminologia
 
-Ter
-uma [terminologia padrão](https://gathercontent.com/blog/the-importance-of-defining-terms-on-every-project-and-how-to-agree-them)
-é importante porque, em projetos complexos, é comum o uso de termos técnicos ou específicos da área de atuação. Ao
-normalizar essa linguagem, todos os envolvidos no projeto conseguem se comunicar de maneira mais eficiente, sem precisar
-explicar ou esclarecer o significado de cada termo, evitando confusões ou mal-entendidos.
+Ter uma [terminologia padrão](https://gathercontent.com/blog/the-importance-of-defining-terms-on-every-project-and-how-to-agree-them)
+é importante porque, em projetos complexos, é comum o uso de termos técnicos ou específicos da área de atuação. Ao normalizar essa linguagem, todos os envolvidos no projeto conseguem se comunicar de maneira mais eficiente, sem precisar explicar ou esclarecer o significado de cada termo, evitando confusões ou mal-entendidos.
 
-Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reunião. Se todos os membros da equipe
-estiverem familiarizados com o termo, eles saberão que se trata de um item de trabalho. Isso evita que haja perda de
-tempo ou mal-entendido do que esta sendo falado, e possibilita que a equipe continue a discussão de forma mais
-produtiva.
+Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reunião. Se todos os membros da equipe estiverem familiarizados com o termo, eles saberão que se trata de um item de trabalho. Isso evita que haja perda de tempo ou mal-entendido do que esta sendo falado, e possibilita que a equipe continue a discussão de forma mais produtiva.
 
 | Nome  | Definição                                                                                                                                                                                                                                 | Contexto |
 |-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
