@@ -1,4 +1,4 @@
-# Bem-vindo a Dump!
+## Bem-vindo a Dump!
 
 Queremos te proporcionar as boas-vindas e dizer que estamos honrados em tê-lo na nossa equipe. Que seja muito proveitoso para todos nós
 A nossa parceria está começando e temos certeza que o sucesso será garantido,
@@ -17,12 +17,14 @@ Esperamos que esta seção de "Manual do Novo Colaborador" o ajude a se orientar
 
 Desejamos-lhe todo o sucesso e agradecemos por fazer parte da Dump Tecnologia.
 
+## Terminologia
+A normalização de terminologia é o processo de padronizar os termos e palavras usados em um projeto ou empresa, para garantir que todos estejam falando a mesma linguagem e entendendo uns aos outros de maneira consistente e eficaz, evitando confusões ou mal-entendidos.
 
-# Guias para leitura
+## Guias para leitura
 
-## Livros
+### Livros
 
-### Desenvolvimento de software
+#### Desenvolvimento de software
 
 Os livros dessa categoria são importantes mas indifere de uma linguagem de programação
 
