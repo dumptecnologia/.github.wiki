@@ -13,6 +13,7 @@
 - [Boas-vindas!](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-novo-colaborador)
 - [Comunicação](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-Novo-Colaborador#comunica%C3%A7%C3%A3o)
 - [Terminologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-Novo-Colaborador#terminologia)
+- [Guias de Leitura](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%B6%F0%9F%8F%BD-Manual-do-Novo-Colaborador#guias-de-leitura)
 
 ### [👨🏽‍💻 Metodologia](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
 - [Padronização de Processos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia)
