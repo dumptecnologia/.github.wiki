@@ -116,11 +116,29 @@ gitGraph
 
 ## Convenção de Projeto
 
-...
+Padrões de projeto são essenciais para a organização e qualidade de um projeto. Eles fornecem uma estrutura comum para todos os colaboradores do projeto seguirem, garantindo que todo o código esteja no mesmo formato e seguindo as mesmas convenções. Isso facilita a manutenção e o desenvolvimento futuro do projeto, pois todos os colaboradores estarão familiarizados com a estrutura e os padrões utilizados.
+
+Além disso, os padrões de projeto também ajudam a garantir que o projeto seja escalável e fácil de entender para novos colaboradores. Isso é especialmente importante em projetos de grande escala ou em equipes de desenvolvimento distribuídas.
+
+Nesta seção, abordaremos os padrões de commits, branchs e pull requests. Esses padrões são cruciais para manter o histórico de alterações do projeto organizado e compreensível para todos os colaboradores. Também discutiremos os padrões de repositório, incluindo a estrutura de pastas e scripts de automação.
 
 ### Padrões de Repositorio
 
-...
+É importante seguir alguns padrões nos nossos repositórios para manter a organização e facilitar a troca entre projetos.
+
+#### Nomes de repositórios
+
+Para projetos de clientes, recomendamos que os nomes dos repositórios comecem com o prefixo do cliente, seguido pelo nome do projeto. Por exemplo: `fipo-<nome-do-projeto>`. Dessa forma, fica mais fácil identificar os projetos de cada cliente e facilitar a troca entre eles.
+
+#### Documentação e informações
+
+Todos os repositórios devem ter um arquivo README que informe sobre a finalidade do projeto, as tecnologias utilizadas e como subir e testar o projeto em ambiente local. Além disso, toda a documentação, fluxogramas e desenhos de arquitetura devem estar na pasta `docs`.
+
+#### Scripts e automação
+
+Para facilitar o uso e o gerenciamento do código do repositório, recomendamos que scripts para automatizar processos, como testes, atualização de dependências e subida do projeto, estejam na pasta `bin`. É aconselhável ter um script bash chamado `build-and-up.sh` que faça a subida e configuração do ambiente automaticamente.
+
+Outra recomendação é evitar depender do host do colaborador ao utilizar ferramentas, APIs ou serviços, e utilizar o Docker para garantir a integridade do projeto entre colaboradores e máquinas.
 
 ### Padrões de Branch's
 
@@ -139,7 +157,6 @@ As branch's devem ser nomeadas com o padrão `<id-issue>-<titulo-issue>` onde `<
 Conforme a documentação do [Conventional Commits](https://www.conventionalcommits.org/pt-br/), Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define um conjunto de regras para criar um histórico de commit explícito, facilitando a criação de ferramentas automatizadas.
 
 Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho de código que foi commitado. Isso é feito atraves de palavras-chave que vão informar a categoria ou tipo daquele commit, por exemplo.
-
 
 A mensagem do commit deve ser estruturada da seguinte forma:
 
