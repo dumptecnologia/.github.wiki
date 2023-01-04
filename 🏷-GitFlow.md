@@ -47,6 +47,8 @@ gitGraph
     merge fixes
     checkout main
     merge homolog
+    commit
+    commit
 ```
 ## Versionamento Semântico
 
