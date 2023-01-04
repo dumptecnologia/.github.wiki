@@ -22,13 +22,13 @@ Hoje usamos o [Jira](https://www.atlassian.com/br/software/jira) como ferramenta
 
 ## **Repositórios dos Projetos**
 
-A Dump tem dois repositórios principais de código, o[Dump Tecnologia `/dumptecnologia`](https://github.com/dumptecnologia)onde deixamos os projetos principais da empresa e dos clientes, e o[The Dump Components `/dump-components`](https://github.com/dump-components)que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
+A Dump tem dois repositórios principais de código, o [Dump Tecnologia `/dumptecnologia`](https://github.com/dumptecnologia) onde deixamos os projetos principais da empresa e dos clientes, e o [The Dump Components `/dump-components`](https://github.com/dump-components) que usamos para pequenos pacotes de código a ser usados nos projetos principais. Essa divisão foi feita para não poluir o repositório principal com pequenos pacotes de apoio ou código de builds.
 
-Hoje usamos o[Github](https://github.com/)como serviço principal para armazenar nossos projetos.
+Hoje usamos o [Github](https://github.com/) como serviço principal para armazenar nossos projetos.
 
 ### **Publico ou Privado?**
 
-Seguimos uma filosofia de[Software Livre](https://www.alura.com.br/artigos/o-que-e-software-livre#:~:text=Software%20Livre%20(Free%20Software)%20%C3%A9,mudar%20e%20melhorar%20o%20software.), pois utilizamos e ganhamos dinheiro com eles, logo, nada mais justo que nossos projetos de apoio ou imagens docker, por exemplo, possam ser usados e compartilhados com a comunidade. Projetos de clientes DEVE ser por padrão,`privados`, exceções podem ocorrer caso a caso, mais tenha em mente que na criação de um projeto para algum cliente, o mesmo DEVE estar como`privado`nas configurações do repositório. Projetos de apoio, repositório de compartilhamento de pacotes ou imagens docker, DEVE estar como`publico`, incentivamos a qualquer um mandar seu[PR](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+Seguimos uma filosofia de [Software Livre](https://www.alura.com.br/artigos/o-que-e-software-livre#:~:text=Software%20Livre%20(Free%20Software)%20%C3%A9,mudar%20e%20melhorar%20o%20software.), pois utilizamos e ganhamos dinheiro com eles, logo, nada mais justo que nossos projetos de apoio ou imagens docker, por exemplo, possam ser usados e compartilhados com a comunidade. Projetos de clientes DEVE ser por padrão, `privados`, exceções podem ocorrer caso a caso, mais tenha em mente que na criação de um projeto para algum cliente, o mesmo DEVE estar como`privado`nas configurações do repositório. Projetos de apoio, repositório de compartilhamento de pacotes ou imagens docker, DEVE estar como`publico`, incentivamos a qualquer um mandar seu[PR](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 e contribuir com melhorias, documentação e sugestão.
 
 <br><br>
@@ -67,7 +67,7 @@ Além de outras vantagens (em inglês):
 
 Enfim, no final das contas, escrever inglês é vantajoso em minha opnião. Mas para isso o resto da seu time tem que saber escrever/ler bem em inglês (para não ser mais uma dificuldade).
 
-E claro,**seja consistente**. Assuma uma forma em seu projeto e a mantenha.
+E claro, **seja consistente**. Assuma uma forma em seu projeto e a mantenha.
 
 <br><br>
 
@@ -77,11 +77,10 @@ E claro,**seja consistente**. Assuma uma forma em seu projeto e a mantenha.
 
 Enquanto trabalhamos em algum projeto, sempre acaba surgindo a necessidade de refatorar uma classe para melhorar seu design, até porque o código envelhece,[então precisamos frequentemente melhorá-lo para que ele envelheça bem e não se torne um legado ruim](http://blog.triadworks.com.br/lidando-com-codigo-legado). Logo, manter nosso código limpo é um desafio constante! O problema é que nós não temos tempo de sair refatorando nossas classes para garantir que o[código está limpo](http://blog.triadworks.com.br/clean-code-matters).
 
-Não limpar nosso código significa acumular uma dívida,**um débito técnico
+Não limpar nosso código significa acumular uma dívida, **um débito técnico
 **, que algum dia será cobrado. Se esse débito crescer muito, então ficará quase impossível manter o código. Mas o que podemos fazer para reduzir esse débito técnico?
 
-Para lidar com isso nós podemos seguir uma das regras dos escoteiros:**sempre deixar o campo por onde estamos passando
-mais limpo do que quando o encontramos
+Para lidar com isso nós podemos seguir uma das regras dos escoteiros: **sempre deixar o campo por onde estamos passando mais limpo do que quando o encontramos
 **. Não precisamos limpar todo o lixo do campo, apenas deixar o campo um pouco mais limpo que antes. Se todos os escoteiros aplicarem essa boa prática, o campo irá se tornar muito mais limpo que antes. Isso também desenvolve um senso de coletivismo entre os escoteiros no qual todos passam a cuidar da qualidade do campo como um todo sem deixar a responsabilidade para apenas uma pessoa.
 
 Bem, e porque devemos aplicar essa regra em nosso código mesmo? O fato é que em algum momento você vai ter que pagar esse débito técnico com refactoring (limpar toda o código sujo acumulado), aplicar a regra dos escoteiros fará com que esse trabalho não se acumule.
@@ -93,8 +92,8 @@ Aplicar apenas uma técnica de refactoring pode não fazer tanta diferença, mas
 
 Lembre-se: seu teste também é código. O código dos testes também precisa ser refatorado para manter sua qualidade e não acumular o débito técnico, logo, aplique essa mesma regra para todo o código, incluindo o código de testes!
 
-E se a aplicação não possui testes ou tem uma cobertura baixa de testes, podemos considerar que**aumentar a cobertura de
-testes**é uma aplicação da regra do bom escoteiro.
+E se a aplicação não possui testes ou tem uma cobertura baixa de testes, podemos considerar que **aumentar a cobertura
+de testes** é uma aplicação da regra do bom escoteiro.
 
 <br><br>
 
