@@ -1,6 +1,8 @@
 ## Introdução
 
-...
+Nesta seção, explicaremos os padrões de fluxo de trabalho que utilizamos para gerenciar projetos utilizando Git. Acompanhar esses padrões nos ajuda a manter uma boa organização e facilita a comunicação entre os membros da equipe. Além disso, esses padrões nos permitem criar um histórico de alterações coerente e fácil de entender, o que é fundamental em projetos de software. Vamos explicar como funciona o processo de desenvolvimento, homologação e release de projetos, bem como os padrões de branchs, commits e pull requests que utilizamos.
+
+Usamos uma variação do [Git Flow](https://www.bitbull.it/en/blog/how-git-flow-works/) em conjunto com o [Conventional Commits](https://www.conventionalcommits.org/pt-br/) e o [Versionamento Semântico](https://semver.org/lang/pt-BR/) para criar o fluxo de trabalho em nossos projetos. É importante ler os artigos sobre esses temas para entender completamente como eles são utilizados em nosso fluxo. Neste artigo, abordaremos apenas as implementações específicas que fazemos e um resumo desses conceitos.
 <br><br>
 
 ## Fluxo
