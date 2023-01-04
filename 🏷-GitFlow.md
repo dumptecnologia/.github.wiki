@@ -2,26 +2,70 @@
 
 ...
 
-## Git
+## Fluxo
 
-...
+> É recomendado ler o artigo sobre [Git Flow](https://www.bitbull.it/en/blog/how-git-flow-works/) para total coompreensão dos padrões aplicados.
 
-## Branch's
+Nosso fluxo sempre começa da branch ``main``, ela se refere ao código que está em produção. 
 
-...
+A partir da branch `main` temos a
+branch de homologação, aqui chamada de `homolog` ou QA. É da branch de homologação que saem as releases e versões novas do
+projeto. É da branch de `homolog` que os colaboradores criam suas ramificações de trabalho que, após concluídas, são
+mergeadas novamente na `homolog` para que então, na janela de deploy, seja criada a release e mergeada na `main`, onde o
+código irá entrar em produção. 
+
+Branches de correções que têm prefixado `fix` são criadas a partir da `main` e mergeadas tanto
+na `main` quanto na `homolog` seguindo as práticas de versionamento semântico.
+
+O seguinte diagrama exemplifica esse fluxo de branchs nos projetos.
+
+```mermaid
+%%{init: { 'logLevel': 'debug', 'gitGraph': {'showCommitLabel': false}} }%%
+
+gitGraph
+    commit
+    branch fixes
+    branch homolog
+    checkout homolog
+    commit
+    branch feat-189
+    commit
+    checkout homolog
+    commit
+    branch feat-394
+    commit
+    checkout homolog
+    merge feat-394
+    checkout feat-189
+    commit id: "add"
+    checkout fixes
+    commit
+    checkout main
+    merge fixes
+    checkout homolog
+    merge feat-189
+    merge fixes
+    checkout main
+    merge homolog
+```
+## Versionamento Semântico
+
 
 ## Convenção de Projeto
 
 ...
 
-## Padrões de Projeto
+### Padrões de Repositorio
+
+...
+
+### Padrões de Branch's
 
 ...
 
 ### Padrões de Commits
 
-> É recomendado ler o artigo original do [Conventional Commits](https://www.conventionalcommits.org/pt-br/) para total
-> coompreensão.
+> É recomendado ler o artigo original do [Conventional Commits](https://www.conventionalcommits.org/pt-br/) para total coompreensão.
 
 Conforme a documentação do [Conventional Commits](https://www.conventionalcommits.org/pt-br/), Commits Semânticos são
 uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define um conjunto de regras para criar
