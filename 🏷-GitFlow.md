@@ -52,6 +52,7 @@ Abaixo uma tabela dos tipos prefixados que a Dump usa, eles informam a intençã
 | `build`    | Commits do tipo build são utilizados quando são realizadas modificações em **arquivos de build e dependências**.                                                                                                                                                                                  |
 | `refactor` | Commits do tipo refactor referem-se a mudanças devido a **refatorações que não alterem sua funcionalidade**, como por exemplo, uma alteração no formato como é processada determinada parte da tela, mas que manteve a mesma funcionalidade, ou melhorias de performance devido a um code review. |
 | `ci`       | Commits do tipo ci indicam mudanças relacionadas a **integração contínua** (*continuous integration*).                                                                                                                                                                                            |
+| `revert`   |                                                                                                                                                                                                                                                                                                   |
 
 #### Recomendações
 

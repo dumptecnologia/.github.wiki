@@ -21,6 +21,12 @@
 - [Repositórios dos Projetos](https://github.com/dumptecnologia/.github/wiki/%F0%9F%91%A8%F0%9F%8F%BD%E2%80%8D%F0%9F%92%BB-Metodologia#reposit%C3%B3rios-dos-projetos)
 
 ### [🏷 GitFlow](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow)
+- [Git](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
+- [Branch's](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
+- [Convenção de Projeto](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
+- [Padrões de Projeto](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
+- [Padrões de Commits](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
+- [Padrões de Pull Request](https://github.com/dumptecnologia/.github/wiki/%F0%9F%8F%B7-GitFlow#Git)
 
 ### [🔧 Ferramentas](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%A7-Ferramentas)
 - [🐙 Github](https://github.com/dumptecnologia/.github/wiki/%F0%9F%94%A7-Ferramentas#github)
