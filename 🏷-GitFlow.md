@@ -105,10 +105,9 @@ gitGraph
     checkout homolog
     merge feat-321
     commit
-    commit
-    commit
     checkout main
     merge homolog tag: "release 0.2"
+    commit
     commit
     commit
 ```
