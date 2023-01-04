@@ -124,7 +124,13 @@ gitGraph
 
 ### Padrões de Branch's
 
-...
+As branch's devem ser nomeadas com o padrão `<id-issue>-<titulo-issue>` onde `<id-issue>` é o número da issue associada na ferramenta de organização de tarefas (atualmente o Jira) e `<titulo-issue>` é o título da issue. Atualmente, não há um consenso se o nome da branch deve ser em inglês ou em português, mas é importante lembrar que toda branch de atuação deve ter uma issue associada. Exceto pelo `<id-issue>`, o resto do nome da branch deve ser em minúsculo e sem caracteres especiais. Isso ajuda a manter uma organização consistente e fácil de rastrear.
+
+#### Exemplos
+
+- DETR-166-implementar-fila-por-status-na-execucao-da-rotina-de-tarefas
+- FILX-321-corrigir-bug-carrinho
+- ERTA-41-otimizar-consulta-banco-dados
 
 ### Padrões de Commits
 
@@ -133,6 +139,7 @@ gitGraph
 Conforme a documentação do [Conventional Commits](https://www.conventionalcommits.org/pt-br/), Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define um conjunto de regras para criar um histórico de commit explícito, facilitando a criação de ferramentas automatizadas.
 
 Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho de código que foi commitado. Isso é feito atraves de palavras-chave que vão informar a categoria ou tipo daquele commit, por exemplo.
+
 
 A mensagem do commit deve ser estruturada da seguinte forma:
 
@@ -146,16 +153,16 @@ A mensagem do commit deve ser estruturada da seguinte forma:
 
 Abaixo uma tabela dos tipos prefixados que a Dump usa, eles informam a intenção do seu commit.
 
-| Tipo       | Descrição                                                                                                                                                                                                                                               |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `feat`     | Usado quando um commit adiciona um novo recurso ou biblioteca. (se relaciona com o *MINOR* do versionamento semântico).                                                                                                                                 |
-| `fix`      | Usado quando um commit está corrigindo um bug ou problema inesperado. (se relaciona com o *PATCH* do versionamento semântico).                                                                                                                          |
-| `docs`     | Usado para indicar que houve mudanças ou adição na documentação do projeto, como por exemplo, atualizações em fluxogramas ou desenhos de arquitetura. (Não inclui alterações em código).                                                                |
-| `test`     | Usado para indicar que houve mudanças ou adição de testes no projeto. Isso inclui tanto a criação de novos testes quanto a alteração de testes existentes. (Não inclui alterações em código).                                                           |
-| `build`    | Usado para indicar que houve mudanças ou adição na configuração do build, como arquivos de configuração ou scripts de compilação. (Não inclui alterações em código).                                                                                    |
-| `refactor` | Usado para indicar que houve mudanças no código que não incluem adição de novas funcionalidades ou correção de bugs. Pode incluir ajustes de performance, limpeza de código, refatoração de código existente ou remoção de dependências desnecessárias. |
-| `ci`       | Usado para indicar alterações na configuração de integração contínua (CI). (Não inclui alterações em código)                                                                                                                                            |
-| `revert`   | Usado para indicar que um commit está revertendo uma alteração anterior, devendo acompanhar os hashes dos commits revertidos.                                                                                                                           |
+| Tipo       | Descrição                                                                                                                                                                                                                  |
+|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `feat`     | Adiciona um novo recurso ou biblioteca. (se relaciona com o *MINOR* do versionamento semântico).                                                                                                                           |
+| `fix`      | Corrigindo um bug ou problema inesperado. (se relaciona com o *PATCH* do versionamento semântico).                                                                                                                         |
+| `docs`     | Mudanças ou adição na documentação do projeto, como por exemplo, atualizações em fluxogramas ou desenhos de arquitetura. (Não inclui alterações em código).                                                                |
+| `test`     | Mudanças ou adição de testes no projeto. Isso inclui tanto a criação de novos testes quanto a alteração de testes existentes. (Não inclui alterações em código).                                                           |
+| `build`    | Mudanças ou adição na configuração do build, como arquivos de configuração ou scripts de compilação. (Não inclui alterações em código).                                                                                    |
+| `refactor` | Mudanças no código que não incluem adição de novas funcionalidades ou correção de bugs. Pode incluir ajustes de performance, limpeza de código, refatoração de código existente ou remoção de dependências desnecessárias. |
+| `ci`       | Alterações na configuração de integração contínua (CI). (Não inclui alterações em código)                                                                                                                                  |
+| `revert`   | Revertendo uma alteração anterior, devendo acompanhar os hashes dos commits revertidos.                                                                                                                                    |
 
 #### Recomendações
 
@@ -182,4 +189,41 @@ Abaixo uma tabela dos tipos prefixados que a Dump usa, eles informam a intençã
 
 ### Padrões de Pull Request
 
-...
+Todos os pull requests são abertos na ferramenta de gerenciamento de projetos utilizada, atualmente o GitHub. Pull requests para novas funcionalidades devem ser abertas a partir da branch de `homolog`. Utilizamos o método
+**squash** em pull requests para homologação, de modo a centralizar as alterações que vieram a partir de uma issue.
+
+Os pull requests abertos para homologação devem seguir o padrão `<tipo>: <título-issue> #<id-issue> (#<número-pull-request>)` e não devem ultrapassar 72 caracteres. Pode ser necessário resumir o título da issue para se adequar a esse limite.
+
+As atualizações do ambiente são realizadas em janelas específicas de cada projeto, que são definidas com o cliente para determinarmos os melhores períodos para essas atualizações. Esses pull requests de homologação para produção são nomeados no seguinte padrão: "`release <número-release> (#<número-pull-request>)`". Esses pull requests são realizados com merge request para preservar a lista de alterações. PRs de `fixe` devem seguir esse mesmo padrao.
+
+Recomendamos que os pull requests de release também contenham uma descrição com o intervalo de tempo das alterações e uma lista do Change log.
+
+#### Exemplo de pull request para homologação `homolog`
+
+```text
+debit: criar componente de view chamado printing #DETR-463 (#386)
+```
+
+#### Exemplo de pull request para produção `main`
+
+```text
+release 0.56 (#393)
+
+Intervalo
+De: 7/Março/2022
+Até: 26/Abril/2022
+
+Change log
+- Adicionado suporte a Redis no desenvolvimento local (FIPO-529)
+- Adicionado botão de pesquisa na barra de navegação (FIPO-519)
+- Criado provedor para implementação de nova macro "whereContains"
+- Criada rota de pesquisa
+```
+
+#### Exemplo de pull request de correção `fixe` para produção `main`
+
+```text
+release 0.56.6 (#401)
+
+- Corrigido problema com botões que não estavam funcionando corretamente (FIPO-549)
+```
