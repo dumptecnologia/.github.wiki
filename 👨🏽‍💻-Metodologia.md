@@ -75,7 +75,7 @@ E claro, **seja consistente**. Assuma uma forma em seu projeto e a mantenha.
 
 > ***Uma forma simples e eficaz de melhorar a qualidade do seu código legado!***
 
-Enquanto trabalhamos em algum projeto, sempre acaba surgindo a necessidade de refatorar uma classe para melhorar seu design, até porque o código envelhece,[então precisamos frequentemente melhorá-lo para que ele envelheça bem e não se torne um legado ruim](http://blog.triadworks.com.br/lidando-com-codigo-legado). Logo, manter nosso código limpo é um desafio constante! O problema é que nós não temos tempo de sair refatorando nossas classes para garantir que o[código está limpo](http://blog.triadworks.com.br/clean-code-matters).
+Enquanto trabalhamos em algum projeto, sempre acaba surgindo a necessidade de refatorar uma classe para melhorar seu design, até porque o código envelhece, [então precisamos frequentemente melhorá-lo para que ele envelheça bem e não se torne um legado ruim](http://blog.triadworks.com.br/lidando-com-codigo-legado). Logo, manter nosso código limpo é um desafio constante! O problema é que nós não temos tempo de sair refatorando nossas classes para garantir que o[código está limpo](http://blog.triadworks.com.br/clean-code-matters).
 
 Não limpar nosso código significa acumular uma dívida, **um débito técnico
 **, que algum dia será cobrado. Se esse débito crescer muito, então ficará quase impossível manter o código. Mas o que podemos fazer para reduzir esse débito técnico?
@@ -85,7 +85,7 @@ Para lidar com isso nós podemos seguir uma das regras dos escoteiros: **sempre 
 
 Bem, e porque devemos aplicar essa regra em nosso código mesmo? O fato é que em algum momento você vai ter que pagar esse débito técnico com refactoring (limpar toda o código sujo acumulado), aplicar a regra dos escoteiros fará com que esse trabalho não se acumule.
 
-Sempre que você passar por uma classe para fazer alguma alteração, aproveite para aplicar algumas das técnicas de refactoring. Não precisa ser um refactoring grande! Você pode fazer refactorings simples como[renomear uma variável, extrair um método de um método grande, remover código duplicado, separar as responsabilidades](http://blog.triadworks.com.br/funcoes-pequenas-e-concisas)
+Sempre que você passar por uma classe para fazer alguma alteração, aproveite para aplicar algumas das técnicas de refactoring. Não precisa ser um refactoring grande! Você pode fazer refactorings simples como [renomear uma variável, extrair um método de um método grande, remover código duplicado, separar as responsabilidades](http://blog.triadworks.com.br/funcoes-pequenas-e-concisas)
 etc.
 
 Aplicar apenas uma técnica de refactoring pode não fazer tanta diferença, mas se toda sua equipe seguir a regra do bom escoteiro, com certeza vocês terão um código mais limpo. Dessa forma você estará melhorando a qualidade do código da sua aplicação, porém sem atrasar as entregas por ter perdido o dia todo refatorando sozinho uma classe inteira.

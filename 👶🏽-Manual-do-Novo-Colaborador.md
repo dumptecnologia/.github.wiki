@@ -1,8 +1,6 @@
 ## Bem-vindo a Dump!
 
-Queremos te proporcionar as boas-vindas e dizer que estamos honrados em tê-lo na nossa equipe. Que seja muito proveitoso para todos nós!
-A nossa parceria está começando e temos certeza que o sucesso será garantido, é uma honra recebê-lo em nossa equipe. Que possamos acrescentar a sua vida profissional e que você venha somar a nossa empresa!
-Seja bem-vindo!
+Queremos te proporcionar as boas-vindas e dizer que estamos honrados em tê-lo na nossa equipe. Juntos, temos certeza que alcançaremos o sucesso. É uma honra ter você conosco e esperamos que essa parceria traga muitos frutos para todos nós. Acreditamos que você fará uma grande contribuição para a empresa e estamos ansiosos para ver o que poderemos realizar. Seja bem-vindo!
 
 A Dump Tecnologia é uma empresa que se dedica a proporcionar soluções inteligentes e de qualidade aos nossos clientes. Valorizamos a qualidade, transparência, confiabilidade, respeito e responsabilidade em tudo o que fazemos. Acreditamos no potencial de cada um dos nossos colaboradores e trabalhamos juntos para alcançar o sucesso.
 
@@ -35,8 +33,8 @@ Ter uma [terminologia padrão](https://gathercontent.com/blog/the-importance-of-
 
 Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reunião. Se todos os membros da equipe estiverem familiarizados com o termo, eles saberão que se trata de um item de trabalho. Isso evita que haja perda de tempo ou mal-entendido do que esta sendo falado, e possibilita que a equipe continue a discussão de forma mais produtiva.
 
-| Nome  | Definição                                                                                                                                                                                                                                 | Contexto |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| Nome  | Definição                                                                                                                                                                                                                                  | Contexto |
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
 | Issue | Refere-se ao item de trabalho que é atribuído a um colaborador para ser realizado. Ele pode ser um problema a ser solucionado, uma tarefa a ser concluída ou uma nova funcionalidade a ser desenvolvida. O que pode ser designado à atuar. | Global   |
 
 <br><br>
@@ -47,7 +45,7 @@ Por exemplo, imagine que um colaborador menciona a palavra "issue" em uma reuni�
 
 #### Desenvolvimento de software
 
-> Os livros dessa categoria são importantes, mas indefere de uma linguagem de programação.
+> Os livros dessa categoria são importantes e indefere de uma linguagem de programação.
 
 [Código limpo: Habilidades práticas do Agile Software](https://www.amazon.com.br/C%C3%B3digo-limpo-Robert-C-Martin/dp/8576082675/ref=pd_bxgy_img_sccl_1/140-5451622-5638162?pd_rd_w=KQLIe&content-id=amzn1.sym.57f5b0c5-8f2e-45a4-8595-2eb0fcbe85cd&pf_rd_p=57f5b0c5-8f2e-45a4-8595-2eb0fcbe85cd&pf_rd_r=EBHPN5NV6FHQPNN4VXG2&pd_rd_wg=FTuWF&pd_rd_r=67f92a3d-a191-4da7-83e6-4e8ca41445a0&pd_rd_i=8576082675&psc=1)
 
