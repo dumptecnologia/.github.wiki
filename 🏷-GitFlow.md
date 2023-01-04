@@ -146,32 +146,39 @@ A mensagem do commit deve ser estruturada da seguinte forma:
 
 Abaixo uma tabela dos tipos prefixados que a Dump usa, eles informam a intenção do seu commit.
 
-| Tipo       | Descrição                                                                                                                                                                                                                                                                                         |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `feat`     | Usado quando um commit adiciona um novo recurso ou biblioteca. (se relaciona com o *MINOR* do versionamento semântico).                                                                                                                                                                           |
-| `fix`      | Commits do tipo fix indicam que seu trecho de código commitado está **solucionando um problema** (bug fix), (se relaciona com o PATCH do versionamento semântico).                                                                                                                                |
-| `docs`     | Commits do tipo docs indicam que houve **mudanças na documentação**, como, por exemplo, no Readme do seu repositório. (Não inclui alterações em código).                                                                                                                                          |
-| `test`     | Commits do tipo test são utilizados quando são realizadas **alterações em testes**, seja criando, alterando ou excluindo testes unitários. (Não inclui alterações em código)                                                                                                                      |
-| `build`    | Commits do tipo build são utilizados quando são realizadas modificações em **arquivos de build e dependências**.                                                                                                                                                                                  |
-| `refactor` | Commits do tipo refactor referem-se a mudanças devido a **refatorações que não alterem sua funcionalidade**, como por exemplo, uma alteração no formato como é processada determinada parte da tela, mas que manteve a mesma funcionalidade, ou melhorias de performance devido a um code review. |
-| `ci`       | Commits do tipo ci indicam mudanças relacionadas a **integração contínua** (*continuous integration*).                                                                                                                                                                                            |
-| `revert`   |                                                                                                                                                                                                                                                                                                   |
+| Tipo       | Descrição                                                                                                                                                                                                                                               |
+|------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `feat`     | Usado quando um commit adiciona um novo recurso ou biblioteca. (se relaciona com o *MINOR* do versionamento semântico).                                                                                                                                 |
+| `fix`      | Usado quando um commit está corrigindo um bug ou problema inesperado. (se relaciona com o *PATCH* do versionamento semântico).                                                                                                                          |
+| `docs`     | Usado para indicar que houve mudanças ou adição na documentação do projeto, como por exemplo, atualizações em fluxogramas ou desenhos de arquitetura. (Não inclui alterações em código).                                                                |
+| `test`     | Usado para indicar que houve mudanças ou adição de testes no projeto. Isso inclui tanto a criação de novos testes quanto a alteração de testes existentes. (Não inclui alterações em código).                                                           |
+| `build`    | Usado para indicar que houve mudanças ou adição na configuração do build, como arquivos de configuração ou scripts de compilação. (Não inclui alterações em código).                                                                                    |
+| `refactor` | Usado para indicar que houve mudanças no código que não incluem adição de novas funcionalidades ou correção de bugs. Pode incluir ajustes de performance, limpeza de código, refatoração de código existente ou remoção de dependências desnecessárias. |
+| `ci`       | Usado para indicar alterações na configuração de integração contínua (CI). (Não inclui alterações em código)                                                                                                                                            |
+| `revert`   | Usado para indicar que um commit está revertendo uma alteração anterior, devendo acompanhar os hashes dos commits revertidos.                                                                                                                           |
 
 #### Recomendações
 
-- Adicione um título consistente com o título do conteúdo;
+- Use um título consistente com o conteúdo;
+- Mantenha a mensagem de commit dentro dos 72 caracteres;
 - Recomendamos que na primeira linha deve ter no máximo 4 palavras;
-- Para descrever com detalhes, usar a descrição do commit;
-- Um link precisa ser adicionado em sua forma mais autêntica, ou seja: sem encurtadores de link e links afiliados;
+- Forneça detalhes sobre o commit na descrição caso necessário;
+- Use links autênticos, sem encurtadores ou afiliados;
+- Se estiver revertendo um commit anterior, lembre-se de incluir os hashes dos commits revertidos;
+- Se possivel, escreva a mensagem de commit em inglês;
+- Use a ortografia e gramática corretas para facilitar a leitura e compreensão da mensagem;
+- Mantenha a consistência com as mensagens de commit anteriores para manter uma história coerente do projeto;
 
-#### Exemplos
+#### Exemplos de mensagens
 
-- docs: update fluxogram
-- fix: loop schedule deleted files
-- feat: new page login
-- ci: update dockerfile
-- refactor: add arrow functions
-- test: add profile tests
+- feat: add new feature to search bar
+- fix: fix issue with search bar not displaying results
+- docs: update documentation for search bar usage
+- test: add test cases for search bar feature
+- build: update build configuration for search bar feature
+- refactor: refactor search bar code for performance improvements
+- ci: update CI configuration for search bar tests
+- revert: revert previous commit that introduced bug in search bar
 
 ### Padrões de Pull Request
 
