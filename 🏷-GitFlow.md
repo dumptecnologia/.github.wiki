@@ -6,16 +6,11 @@
 
 > É recomendado ler o artigo sobre [Git Flow](https://www.bitbull.it/en/blog/how-git-flow-works/) para total coompreensão dos padrões aplicados.
 
-Nosso fluxo sempre começa da branch ``main``, ela se refere ao código que está em produção. 
+Nosso fluxo sempre começa da branch ``main``, ela se refere ao código que está em produção.
 
-A partir da branch `main` temos a
-branch de homologação, aqui chamada de `homolog` ou QA. É da branch de homologação que saem as releases e versões novas do
-projeto. É da branch de `homolog` que os colaboradores criam suas ramificações de trabalho que, após concluídas, são
-mergeadas novamente na `homolog` para que então, na janela de deploy, seja criada a release e mergeada na `main`, onde o
-código irá entrar em produção. 
+A partir da branch `main` temos a branch de homologação ou QA, aqui chamada de `homolog`. É da branch de homologação que saem as releases e versões novas do projeto. É da branch de `homolog` que os colaboradores criam suas ramificações de trabalho que, após concluídas, são mergeadas novamente na `homolog` para que então, na janela de deploy, seja criada a release e mergeada na `main`, onde o código irá entrar em produção.
 
-Branches de correções que têm prefixado `fix` são criadas a partir da `main` e mergeadas tanto
-na `main` quanto na `homolog` seguindo as práticas de versionamento semântico.
+Branches de correções que têm prefixado `fixe` são criadas a partir da `main` e mergeadas tanto na `main` quanto na `homolog` seguindo as práticas de versionamento semântico.
 
 O seguinte diagrama exemplifica esse fluxo de branchs nos projetos.
 
@@ -24,7 +19,7 @@ O seguinte diagrama exemplifica esse fluxo de branchs nos projetos.
 
 gitGraph
     commit
-    branch fixes
+    branch fixe
     branch homolog
     checkout homolog
     commit
@@ -38,20 +33,82 @@ gitGraph
     merge feat-394
     checkout feat-189
     commit id: "add"
-    checkout fixes
+    checkout fixe
     commit
     checkout main
-    merge fixes
+    merge fixe
     checkout homolog
     merge feat-189
-    merge fixes
+    merge fixe
     checkout main
     merge homolog
     commit
     commit
 ```
+
 ## Versionamento Semântico
 
+> É recomendado ler o artigo sobre [Versionamento Semântico](https://semver.org/lang/pt-BR/) para total coompreensão dos padrões aplicados.
+
+O [versionamento Semântico](https://semver.org/lang/pt-BR/) é uma técnica de versionamento de software que segue uma estrutura de três números (MAJOR.MINOR.PATCH). Cada um desses números tem um significado específico, conforme as alterações realizadas no código.
+
+MAJOR: é a primeira parte do número de versão e indica mudanças significativas no código, que podem afetar a compatibilidade com versões anteriores.
+
+MINOR: a segunda parte do número de versão indica adição de novas funcionalidades ao código, mantendo a compatibilidade com versões anteriores.
+
+PATCH: a terceira parte do número de versão indica correções de bugs e outras pequenas alterações no código, sem afetar a compatibilidade com versões anteriores.
+
+Na Dump, atualizamos a versão MINOR sempre que uma nova release sobe de `homolog` para `main`. Já para casos de correções de bugs em produção, sempre que subimos da branch `fixe` para `main` atualizamos a versão PATCH. Isso nos permite manter o controle e organização das versões do projeto, facilitando identificar e corrigir possíveis problemas.
+
+Versoões MAJOR são somente atualizadas em lançamentos solidos de projetos em produção ou troca de framework onde a compatibilidade com verões mais antigas é perdida.
+
+O seguinte diagrama exemplifica esse fluxo de versionamento nos projetos.
+
+```mermaid
+%%{init: { 'logLevel': 'debug', 'gitGraph': {'showCommitLabel': false}} }%%
+
+gitGraph
+    commit tag: "release 0.0"
+    branch fixe
+    branch homolog
+    checkout homolog
+    commit
+    branch feat-456
+    commit
+    checkout homolog
+    commit
+    branch refactor-423
+    commit
+    checkout homolog
+    merge refactor-423
+    checkout feat-456
+    commit id: "add"
+    checkout fixe
+    commit
+    checkout main
+    merge fixe tag: "release 0.0.1"
+    checkout homolog
+    merge feat-456
+    merge fixe
+    checkout main
+    merge homolog tag: "release 0.1"
+    checkout homolog
+    commit
+    commit
+    branch feat-321
+    commit
+    commit
+    commit
+    checkout homolog
+    merge feat-321
+    commit
+    commit
+    commit
+    checkout main
+    merge homolog tag: "release 0.2"
+    commit
+    commit
+```
 
 ## Convenção de Projeto
 
@@ -69,13 +126,9 @@ gitGraph
 
 > É recomendado ler o artigo original do [Conventional Commits](https://www.conventionalcommits.org/pt-br/) para total coompreensão.
 
-Conforme a documentação do [Conventional Commits](https://www.conventionalcommits.org/pt-br/), Commits Semânticos são
-uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define um conjunto de regras para criar
-um histórico de commit explícito, facilitando a criação de ferramentas automatizadas.
+Conforme a documentação do [Conventional Commits](https://www.conventionalcommits.org/pt-br/), Commits Semânticos são uma convenção simples para ser utilizada nas mensagens de commit. Essa convenção define um conjunto de regras para criar um histórico de commit explícito, facilitando a criação de ferramentas automatizadas.
 
-Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho
-de código que foi commitado. Isso é feito atraves de palavras-chave que vão informar a categoria ou tipo daquele commit,
-por exemplo.
+Esses commits auxiliarão você e sua equipe a entenderem de forma facilitada quais alterações foram realizadas no trecho de código que foi commitado. Isso é feito atraves de palavras-chave que vão informar a categoria ou tipo daquele commit, por exemplo.
 
 A mensagem do commit deve ser estruturada da seguinte forma:
 
