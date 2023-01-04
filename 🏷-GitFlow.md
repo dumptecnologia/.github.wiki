@@ -1,6 +1,7 @@
 ## Introdução
 
 ...
+<br><br>
 
 ## Fluxo
 
@@ -45,6 +46,8 @@ gitGraph
     commit
     commit
 ```
+
+<br><br>
 
 ## Versionamento Semântico
 
@@ -109,6 +112,8 @@ gitGraph
     commit
     commit
 ```
+
+<br><br>
 
 ## Convenção de Projeto
 
