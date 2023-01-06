@@ -1,5 +1,2 @@
-## Github
-...
-
-## Jira
-...
+- [🐙 Github](https://github.com/dumptecnologia/.github/wiki/🐙-Github)
+- [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔷-Jira)

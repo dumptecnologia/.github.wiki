@@ -31,8 +31,8 @@
   - [Padrões de Pull Request](https://github.com/dumptecnologia/.github/wiki/🏷-GitFlow#padr%C3%B5es-de-pull-request)
 
 ### [🔧 Ferramentas](https://github.com/dumptecnologia/.github/wiki/🔧-Ferramentas)
-- [🐙 Github](https://github.com/dumptecnologia/.github/wiki/🔧-Ferramentas#github)
-- [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔧-Ferramentas#jira)
+- [🐙 Github](https://github.com/dumptecnologia/.github/wiki/🐙-Github)
+- [🔷 Jira](https://github.com/dumptecnologia/.github/wiki/🔷-Jira)
 
 
 ### [📕 Tutoriais](https://github.com/dumptecnologia/.github/wiki/📕-Tutoriais)
