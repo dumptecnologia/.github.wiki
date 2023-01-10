@@ -186,7 +186,7 @@ Abaixo uma tabela dos tipos prefixados que a Dump usa, eles informam a intençã
 #### Recomendações
 
 - Use um título consistente com o conteúdo;
-- Mantenha a mensagem de commit dentro dos 72 caracteres;
+- Mantenha a mensagem de commit dentro dos 72 caracteres (Configure sua IDE para verificação automatica dessa regra);
 - Recomendamos que na primeira linha deve ter no máximo 4 palavras;
 - Forneça detalhes sobre o commit na descrição caso necessário;
 - Use links autênticos, sem encurtadores ou afiliados;
