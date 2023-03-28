@@ -1,7 +1,7 @@
 > Tempo de leitura: 05 minutos.
 > 
 
-# A Primeira Reunião
+# A Reunião
 
 ## Introdução e Apresentação da Equipe:
 
@@ -53,7 +53,7 @@ Aqui estão algumas etapas técnicas que você pode seguir para realizar um leva
 - Encerramento da Reunião: Ao encerrar a reunião, certifique-se de que todas as preocupações do cliente tenham sido abordadas e que os próximos passos sejam claros para ambas as partes. Agende uma próxima reunião, se necessário, para discutir os detalhes adicionais do projeto.
 - Elaboração do Orçamento: Com base nas informações coletadas durante a reunião, elabore um orçamento detalhado que inclua todos os custos envolvidos no projeto. Envie o orçamento para o cliente para que eles possam revisá-lo e fornecer feedback adicional, se necessário.
 
-# ATENÇÂO
+# ATENÇÃO
 
 - Certifique-se de documentar todos os requisitos técnicos relevantes discutidos durante a reunião.
 
