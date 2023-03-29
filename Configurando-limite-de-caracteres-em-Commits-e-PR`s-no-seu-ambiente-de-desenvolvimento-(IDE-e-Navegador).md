@@ -24,7 +24,13 @@ O valor da variável `git.InputValidationLength` é o número máximo de caracte
 
 ## Configuração na JetBrains
 
-...
+1. Abra o JetBrains e vá em "Settings".
+1. Em "Settings", clique em "Version Control" e depois em "Commit".
+1. Localize a opção "Limit Subject Line" e defina o limite de caracteres para 72.
+1. Marque a opção "Show warning" (Mostrar Aviso) para ativar o aviso quando o limite for ultrapassado.
+1. Clique em "OK" para salvar as alterações.
+
+Agora, quando você realizar um commit no JetBrains, a linha do assunto será limitada a 72 caracteres. Se você ultrapassar o limite, o JetBrains irá mostrar um aviso.
 
 ## Configuração no navegador
 
