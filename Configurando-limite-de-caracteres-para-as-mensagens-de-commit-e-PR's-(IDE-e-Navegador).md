@@ -4,9 +4,9 @@ Uma boa prática ao utilizar o Git é limitar o tamanho da linha de assunto do c
 
 #### Índice
 
-- [Configuração no VSCode](#configuração-no-vscode)
-- [Configuração na JetBrains](#configuração-na-jetbrains)
-- [Configuração no navegador](#configuração-no-navegador)
+- [Configuração no VSCode](#configurando-no-vscode)
+- [Configuração na JetBrains](#configurando-na-jetbrains)
+- [Configuração no navegador](#configurando-no-navegador)
 
 ## Configurando no VSCode
 
@@ -18,7 +18,7 @@ Uma boa prática ao utilizar o Git é limitar o tamanho da linha de assunto do c
 
 O valor da variável `git.InputValidationLength` é o número máximo de caracteres permitidos no commit. O valor da variável `git.InputValidationSubjectLength` é o número máximo de caracteres permitidos no assunto do commit.
 
-## Configurando no Jetbrains
+## Configurando na Jetbrains
 
 1. Abra o Jetbrains e vá em "Settings".
 2. Em "Settings", clique em "Version Control" e depois em "Commit".
