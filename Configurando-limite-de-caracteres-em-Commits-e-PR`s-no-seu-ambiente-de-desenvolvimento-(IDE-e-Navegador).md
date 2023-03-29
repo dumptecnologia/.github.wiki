@@ -34,4 +34,13 @@ Agora, quando você realizar um commit no JetBrains, a linha do assunto será li
 
 ## Configuração no navegador
 
-...
+Também podemos configurar o aviso desses limite diretamente pelo navegador, através da extensão [Git Commit Size Checker](https://chrome.google.com/webstore/detail/git-commit-size-checker/bmllpipoppkmokcdnomlbbgeocjhmbag).
+
+1. Abra o Google Chrome e vá para a página da extensão Git Commit Size Checker na Chrome Web Store: [Git Commit Size Checker](https://chrome.google.com/webstore/detail/git-commit-size-checker/bmllpipoppkmokcdnomlbbgeocjhmbag)
+1. Clique no botão "Adicionar ao Chrome" para instalar a extensão.
+1. Aguarde até que a extensão seja instalada e apareça o ícone do Git Commit Size Checker na barra de ferramentas do Chrome.
+
+Após instalado a extensão vai ser ativada automaticamente, agora nas paginas de commit e PR do GitHub ira aparecer uma mensagem quando seu commit ultrapassar o limite de caracteres.
+
+![image](https://user-images.githubusercontent.com/41749399/228569488-00c7c085-20c8-445c-8688-cc175e1b3c4e.png)
+
