@@ -1,6 +1,6 @@
 ## Introdução
 
-Uma boa prática ao utilizar o Git é limitar o tamanho da linha de assunto do commit em 72 caracteres, para que as mensagens fiquem mais legíveis e fáceis de ler, além de não ultrapassar e acabar cortando na visualização da árvore de alterações. Neste tutorial, vamos mostrar como configurar essa opção no VSCode, no Jetbrains e através de uma extensão no navegador.
+Uma boa prática ao utilizar o Git é limitar o tamanho da linha de assunto do commit em 72 caracteres, para que as mensagens fiquem mais legíveis e fáceis de ler, além de não ultrapassar e acabar cortando na visualização da árvore de alterações. Neste tutorial, vamos mostrar como configurar essa opção no VSCode, nas IDE's da Jetbrains e através de uma extensão no navegador.
 
 #### Índice
 
@@ -38,4 +38,4 @@ Também podemos configurar o aviso desses limites diretamente pelo navegador, ut
 
 Após a instalação da extensão, será ativado automaticamente um aviso quando o seu commit ultrapassar o limite de caracteres durante o processo de commit ou PR no GitHub.
 
-![image](https://user-images.githubusercontent.com/41749399/228569488-00c7c085-20c8-445c-8688-cc175e1b3c4e.png)
+![image](https://user-images.githubusercontent.com/41749399/229126038-2b8c467d-d6c7-41a2-8dfc-8166e8cf19c7.png)
