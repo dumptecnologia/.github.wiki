@@ -39,7 +39,7 @@
 - [Git Tree com push automático](https://github.com/dumptecnologia/.github/wiki/📕-Tutoriais#reposit%C3%B3rios-dentro-de-um-reposit%C3%B3rio-com-push-autom%C3%A1tico)
 - [Gerando Certificado SSL auto assinado](https://github.com/dumptecnologia/.github/wiki/📕-Tutoriais#gerando-certificado-ssl-auto-assinado)
 - [Template - Novo Orçamento](https://github.com/dumptecnologia/.github/wiki/Template:-Novo-Or%C3%A7amento)
-- [Configurando limite de caracteres para as mensagens de commit e PR's (IDE e Navegador)](https://github.com/dumptecnologia/.github/wiki/Configurando-limite-de-caracteres-para-as-mensagens-de-commit-e-PR's-(IDE-e-Navegador))
+- [Configurando limite de caracteres nas mensagens de commit](https://github.com/dumptecnologia/.github/wiki/Configurando-limite-de-caracteres-nas--mensagens-de-commit)
 
 ### [📑 Termos de Uso](https://github.com/dumptecnologia/.github/wiki/📑-Termos-de-Uso)
 
